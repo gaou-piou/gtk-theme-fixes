@@ -197,6 +197,8 @@ toolbarview > .bottom-bar .toolbar {
 				background-image: none;
 				box-shadow: none;
 				padding: 0;
+			}
+			&.#{$type}, &.#{$type}:backdrop {
 				color: transparent;
 			}
 			// the glyph only on hover is the native look: Chromium draws the image node in its
@@ -213,17 +215,31 @@ toolbarview > .bottom-bar .toolbar {
 			&.#{$type}:backdrop > image.chromium {
 				background-image: _mac-dot($titlebar-track);
 			}
-			// the dot in place of the glyph (jasper-mac-dot, fixes-variables)
-			&.#{$type}:hover, &.#{$type}:active {
-				color: transparent;
-			}
-			&.#{$type}:hover > image.chromium {
-				color: transparent;
-				background-image: jasper-mac-dot($c), _mac-dot($c);
-			}
-			&.#{$type}:active > image.chromium {
-				color: transparent;
-				background-image: jasper-mac-dot($c), _mac-dot($_press), _mac-dot(mix($titlebar-text, $c, 25%));
+			@if $type == close {
+				// the dot in place of the close glyph (jasper-mac-dot, fixes-variables)
+				&.#{$type}:hover, &.#{$type}:active {
+					color: transparent;
+				}
+				&.#{$type}:hover > image.chromium {
+					color: transparent;
+					background-image: jasper-mac-dot($c), _mac-dot($c);
+				}
+				&.#{$type}:active > image.chromium {
+					color: transparent;
+					background-image: jasper-mac-dot($c), _mac-dot($_press), _mac-dot(mix($titlebar-text, $c, 25%));
+				}
+			} @else {
+				// minimize and maximize keep upstream's glyph on hover and press (its colour, set here:
+				// the rule above would leave the button's currentColor, which Chromium draws the image
+				// in, transparent), with the generic glyph alpha
+				$_glyph: if($colorscheme != 'dracula', white, rgba(black, 0.5));
+				&.#{$type}:hover, &.#{$type}:active {
+					color: $_glyph;
+
+					> image.chromium {
+						color: if(variable-exists("chromium-gtk4-glyph-alpha"), unquote("alpha(#{$_glyph}, #{$chromium-gtk4-glyph-alpha})"), $_glyph);
+					}
+				}
 			}
 			&.#{$type}:backdrop:hover > image.chromium, &.#{$type}:backdrop:active > image.chromium {
 				background-image: _mac-dot($titlebar-track);
@@ -253,7 +269,7 @@ toolbarview > .bottom-bar .toolbar {
 @if $jasper-mac-buttons {
 	windowcontrols, navigation-split-view headerbar windowcontrols {
 		.background &, .csd &, .background.csd &, &, &.start {
-			@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max, close: $titlebutton-close) {
+			@each $type, $c in (close: $titlebutton-close) {
 				> button.#{$type}:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) {
 					// the dot comes with the hover, not after upstream's transition
 					&, > image { transition: all $jasper-mac-dot-transition ease-out; }

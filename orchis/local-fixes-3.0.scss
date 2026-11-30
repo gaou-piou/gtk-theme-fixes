@@ -58,7 +58,7 @@
 	// `headerbar button...` like upstream's own rule (min 16px), which this must outrank
 	headerbar button.titlebutton:not(.suggested-action):not(.destructive-action),
 	.background.csd headerbar.titlebar.default-decoration button.titlebutton:not(.suggested-action):not(.destructive-action) {
-		@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max, close: $titlebutton-close) {
+		@each $type, $c in (close: $titlebutton-close) {
 			&.#{$type} {
 				transition: none;
 

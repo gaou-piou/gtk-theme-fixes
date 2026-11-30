@@ -114,6 +114,9 @@ $lavanda-mac-dot-size: 6px;
 $lavanda-mac-dot-shade: 50%;
 // how long the dot takes to appear (GTK4; none in GTK3): a feel, not a visible fade
 $lavanda-mac-dot-transition: 40ms;
+// minimize and maximize show the icon (no dot: that is the close button's) on hover and press, dark over
+// the yellow / green circle
+$lavanda-mac-glyph: rgba(black, 0.6);
 @function lavanda-mac-dot($c) {
 	$r: $lavanda-mac-dot-size / 2;
 	$d: mix(black, $c, $lavanda-mac-dot-shade);

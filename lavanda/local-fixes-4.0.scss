@@ -362,15 +362,16 @@ $_mac-buttons: (minimize: $lavanda-mac-min, maximize: $lavanda-mac-max, close: $
 						box-shadow: none;
 						opacity: 1;
 					}
+					// the dot on the close button, the icon on the others
 					&:hover {
-						color: transparent;
+						color: if($type == close, transparent, $lavanda-mac-glyph);
 						background-color: $c;
-						background-image: lavanda-mac-dot($c);
+						background-image: if($type == close, lavanda-mac-dot($c), none);
 					}
 					&:active {
-						color: transparent;
+						color: if($type == close, transparent, $lavanda-mac-glyph);
 						background-color: mix($titlebar-text, $c, 25%);
-						background-image: lavanda-mac-dot($c);
+						background-image: if($type == close, lavanda-mac-dot($c), none);
 					}
 					&:backdrop, &:backdrop:hover, &:backdrop:active {
 						color: transparent;
@@ -400,8 +401,10 @@ $_mac-buttons: (minimize: $lavanda-mac-min, maximize: $lavanda-mac-max, close: $
 				background-image: none;
 				box-shadow: none;
 				padding: 0;
-				color: transparent;
 				opacity: 1;
+			}
+			&.#{$type}, &.#{$type}:backdrop {
+				color: transparent;
 			}
 			&.#{$type} > image.chromium {
 				color: transparent;
@@ -409,13 +412,28 @@ $_mac-buttons: (minimize: $lavanda-mac-min, maximize: $lavanda-mac-max, close: $
 				background-image: _mac-circle($c);
 				box-shadow: none;
 			}
-			&.#{$type}:hover > image.chromium {
-				color: transparent;
-				background-image: lavanda-mac-dot($c), _mac-circle($c);
-			}
-			&.#{$type}:active > image.chromium {
-				color: transparent;
-				background-image: lavanda-mac-dot($c), _mac-circle(mix($titlebar-text, $c, 25%));
+			// the dot on the close button, the icon on the others
+			@if $type == close {
+				&.#{$type}:hover, &.#{$type}:active {
+					color: transparent;
+				}
+				&.#{$type}:hover > image.chromium {
+					color: transparent;
+					background-image: lavanda-mac-dot($c), _mac-circle($c);
+				}
+				&.#{$type}:active > image.chromium {
+					color: transparent;
+					background-image: lavanda-mac-dot($c), _mac-circle(mix($titlebar-text, $c, 25%));
+				}
+			} @else {
+				&.#{$type}:hover, &.#{$type}:active {
+					color: $lavanda-mac-glyph;
+
+					> image.chromium { color: $lavanda-mac-glyph; }
+				}
+				&.#{$type}:active > image.chromium {
+					background-image: _mac-circle(mix($titlebar-text, $c, 25%));
+				}
 			}
 			&.#{$type}:backdrop > image.chromium,
 			&.#{$type}:backdrop:hover > image.chromium,

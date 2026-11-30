@@ -85,17 +85,20 @@ window.background.csd.nautilus-file-chooser .content-pane {
 			&.#{$type}:backdrop > image.chromium {
 				background-image: _mac-dot($titlebar-track);
 			}
-			// the dot in place of the glyph (orchis-mac-dot, fixes-variables)
-			&.#{$type}:hover, &.#{$type}:active {
-				color: transparent;
-			}
-			&.#{$type}:hover > image.chromium {
-				color: transparent;
-				background-image: orchis-mac-dot($c), _mac-dot($c);
-			}
-			&.#{$type}:active > image.chromium {
-				color: transparent;
-				background-image: orchis-mac-dot($c), _mac-dot(mix(black, $c, 25%));
+			// the dot in place of the close glyph (orchis-mac-dot, fixes-variables); minimize and
+			// maximize keep upstream's glyph
+			@if $type == close {
+				&.#{$type}:hover, &.#{$type}:active {
+					color: transparent;
+				}
+				&.#{$type}:hover > image.chromium {
+					color: transparent;
+					background-image: orchis-mac-dot($c), _mac-dot($c);
+				}
+				&.#{$type}:active > image.chromium {
+					color: transparent;
+					background-image: orchis-mac-dot($c), _mac-dot(mix(black, $c, 25%));
+				}
 			}
 			&.#{$type}:backdrop:hover > image.chromium, &.#{$type}:backdrop:active > image.chromium {
 				background-image: _mac-dot($titlebar-track);
@@ -124,7 +127,7 @@ window.background.csd.nautilus-file-chooser .content-pane {
 @if $orchis-mac-buttons {
 	windowcontrols, navigation-split-view headerbar windowcontrols {
 		.background &, .csd &, .background.csd &, &, &.start {
-			@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max, close: $titlebutton-close) {
+			@each $type, $c in (close: $titlebutton-close) {
 				> button.#{$type}:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) {
 					// the dot comes with the hover, not after upstream's 75ms (button) / 1200ms (ripple)
 					&, > image { transition: all $orchis-mac-dot-transition ease-out; }
