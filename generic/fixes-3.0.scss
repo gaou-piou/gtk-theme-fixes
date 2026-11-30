@@ -326,9 +326,25 @@ $_dd-titlebutton-size: if(variable-exists("default-decoration-titlebutton-size")
 // (MacTahoe: 4.8px -> 4px), hence the floor(). :backdrop as well: the generic close margin
 // rules above have backdrop variants with a higher specificity.
 
-@mixin _titlebutton-gap($bar-height, $side-left, $side-right, $inset: $_gtk3-titlebutton-inset, $inner: $_windowcontrols-inner-margin) {
+// $content-gap: true (default) = the last button on the content side is as far from the next widget's
+// box as the first one is from the window side (see fixes-4.0 for the decision and option 2);
+// false turns it off for a theme. $content: false for the default decoration (no widget next to it).
+$_content-gap: if(variable-exists("content-gap"), $content-gap, true);
+$_content-gap-space: if(variable-exists("content-gap-space"), $content-gap-space, if(variable-exists("space-size"), $space-size, 0px));
+
+@mixin _titlebutton-gap($bar-height, $side-left, $side-right, $inset: $_gtk3-titlebutton-inset, $inner: $_windowcontrols-inner-margin, $content: true) {
 	$gap: floor(($bar-height - $_gtk3-titlebutton-size) / 2) - $_titlebutton-gap-offset;
 
+	@if $_content-gap and $content {
+		&, &:backdrop {
+			box.left > button.titlebutton:last-child:not(.suggested-action):not(.destructive-action) {
+				&, &:backdrop { margin-right: max(0px, $gap - $inset - $_content-gap-space); }
+			}
+			box.right > button.titlebutton:first-child:not(.suggested-action):not(.destructive-action) {
+				&, &:backdrop { margin-left: max(0px, $gap - $inset - $_content-gap-space); }
+			}
+		}
+	}
 	&, &:backdrop {
 		// the side facing the other buttons gets the theme's own button margin (as in fixes-4.0)
 		box.left > button.titlebutton.close:first-child:not(.suggested-action):not(.destructive-action) {
@@ -377,7 +393,7 @@ $_dd-titlebutton-size: if(variable-exists("default-decoration-titlebutton-size")
 
 @if variable-exists("titlebutton-size") and $_dd-padding and $_dd-min-height {
 	.background.csd > headerbar.titlebar.default-decoration:not(.empty) {
-		@include _titlebutton-gap($_dd-min-height, $_dd-padding, $_dd-padding, $_gtk3-titlebutton-dd-inset, $_gtk3-dd-inner-margin);
+		@include _titlebutton-gap($_dd-min-height, $_dd-padding, $_dd-padding, $_gtk3-titlebutton-dd-inset, $_gtk3-dd-inner-margin, $content: false);
 	}
 }
 

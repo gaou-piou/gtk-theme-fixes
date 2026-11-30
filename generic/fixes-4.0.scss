@@ -390,13 +390,31 @@ $_titlebutton-dd-size: if(variable-exists("titlebutton-default-decoration-size")
 	$_default-decoration-height: max($_default-decoration-height, 2 * $titlebar-corner-radius) !global;
 }
 
-@mixin _titlebutton-gap($bar-height, $inset: $_titlebutton-inset, $size: $titlebutton-size, $offset: 0) {
+// $content-gap: true (default) = the content gap rule below; false turns it off for a theme.
+$_content-gap: if(variable-exists("content-gap"), $content-gap, true);
+$_content-gap-space: if(variable-exists("content-gap-space"), $content-gap-space, if(variable-exists("space-size"), $space-size, 0px));
+
+@mixin _titlebutton-gap($bar-height, $inset: $_titlebutton-inset, $size: $titlebutton-size, $offset: 0, $content: true) {
 	// $offset: how far the headerbar itself sits from the window side (Nautilus' floating sidebar)
 	$gap: floor(($bar-height - $size) / 2) - $_titlebutton-gap-offset - $offset;
 
 	// the side facing the other buttons gets the theme's own button margin, so the close button
 	// is as far from its neighbour as the others are from each other (the $windowcontrols-hmargin
 	// rule above adds calc($button_fix_multiplier * 1em) there: Jasper 19px vs 14px)
+	// The last button on the content side: as far from the next widget's box as the first one is from
+	// the window side (GENERIC RULE "content gap", option 1 of 2, decided 2026-11-30: box to box, no
+	// cost. Option 2, if the box-to-box gap looks uneven where the next widget is a flat icon button
+	// or a title: measure the visible gap in themetest (first non-bar pixel after the last circle)
+	// and set it per theme. $_content-gap-space = what already sits between the controls and the
+	// next widget: the controls' own margin, $space-size in the Fausto-Korpsvart / Vince themes.)
+	@if $_content-gap and $content {
+		windowcontrols.start:not(.empty) > button.image-button:last-child:not(.suggested-action):not(.destructive-action) {
+			margin-right: max(0px, $gap - $inset - $_content-gap-space);
+		}
+		windowcontrols.end:not(.empty) > button.image-button:first-child:not(.suggested-action):not(.destructive-action) {
+			margin-left: max(0px, $gap - $inset - $_content-gap-space);
+		}
+	}
 	windowcontrols.start:not(.empty) > button.image-button.close:first-child:not(.suggested-action):not(.destructive-action) {
 		margin-left: max(-$inset, $gap - floor($_headerbar-size-left) - $inset);
 		@if $_windowcontrols-inner-margin {
@@ -473,7 +491,7 @@ $_titlebutton-dd-size: if(variable-exists("titlebutton-default-decoration-size")
 						}
 					}
 				}
-				@include _titlebutton-gap($_default-decoration-height, $_titlebutton-dd-inset, $_titlebutton-dd-size);
+				@include _titlebutton-gap($_default-decoration-height, $_titlebutton-dd-inset, $_titlebutton-dd-size, $content: false);
 			}
 		}
 	}
