@@ -126,33 +126,47 @@ headerbar .linked:not(.vertical) > entry:not(:only-child) + button {
 	margin-left: $space-size;
 }
 
-// Mac window buttons ($relic-mac-buttons, fixes-variables): on hover and press a dot in place of the
-// glyph (relic-mac-dot), none in a backdrop window. The dot is a gradient on the 16px image, which
+// Mac window buttons ($relic-mac-buttons, fixes-variables): on hover and press the close glyph
+// becomes a dot (relic-mac-dot), minimize and maximize keep their glyph, in the dot's colour (the
+// button's own, darkened), none in a backdrop window. The dot is a gradient on the 16px image, which
 // is the circle in both upstream layouts: the coloured image itself in the classic one (Everforest
 // & co.), a transparent image over the coloured button in the new one (Catppuccin, Vague), so the
 // dot sits on the circle either way, and on the image Chromium draws as well (2026-11-18)
 @if $relic-mac-buttons {
 	windowcontrols, navigation-split-view headerbar windowcontrols {
 		.background &, .csd &, .background.csd &, &, &.start {
-			@each $type, $c in (close: $titlebutton-close) {
+			@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max, close: $titlebutton-close) {
 				> button.#{$type}:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) {
 					// the dot comes with the hover, not after upstream's transition
 					&, > image { transition: all $relic-mac-dot-transition ease-out; }
 
-					&:hover, &:active {
-						color: transparent;
-
-						> image {
+					@if $type == close {
+						&:hover, &:active {
 							color: transparent;
-							background-image: relic-mac-dot($c);
+
+							> image {
+								color: transparent;
+								background-image: relic-mac-dot($c);
+							}
 						}
-					}
-					&:backdrop:hover, &:backdrop:active {
-						color: transparent;
-
-						> image {
+						&:backdrop:hover, &:backdrop:active {
 							color: transparent;
-							background-image: none;
+
+							> image {
+								color: transparent;
+								background-image: none;
+							}
+						}
+					} @else {
+						&:hover, &:active {
+							color: mix(black, $c, $relic-mac-dot-shade);
+
+							> image { color: mix(black, $c, $relic-mac-dot-shade); }
+						}
+						&:backdrop:hover, &:backdrop:active {
+							color: transparent;
+
+							> image { color: transparent; }
 						}
 					}
 				}
@@ -254,14 +268,15 @@ headerbar .linked:not(.vertical) > entry:not(:only-child) + button {
 					> image.chromium { color: transparent; }
 				}
 			} @else {
-				// the glyph on hover and press, upstream's colour ($black): the rule above would leave the
-				// button's currentColor transparent, which Chromium draws the image in, with the generic
-				// glyph alpha
+				// the glyph on hover and press, in the dot's colour (the button's own, darkened): the
+				// rule above would leave the button's currentColor transparent, which Chromium draws the
+				// image in, with the generic glyph alpha
+				$_glyph: mix(black, $c, $relic-mac-dot-shade);
 				&.#{$type}:hover, &.#{$type}:active {
-					color: $black;
+					color: $_glyph;
 
 					> image.chromium {
-						color: if(variable-exists("chromium-gtk4-glyph-alpha"), unquote("alpha(#{$black}, #{$chromium-gtk4-glyph-alpha})"), $black);
+						color: if(variable-exists("chromium-gtk4-glyph-alpha"), unquote("alpha(#{$_glyph}, #{$chromium-gtk4-glyph-alpha})"), $_glyph);
 					}
 				}
 			}
