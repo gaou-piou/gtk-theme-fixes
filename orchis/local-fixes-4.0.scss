@@ -86,7 +86,8 @@ window.background.csd.nautilus-file-chooser .content-pane {
 				background-image: _mac-dot($titlebar-track);
 			}
 			// the dot in place of the close glyph (orchis-mac-dot, fixes-variables); minimize and
-			// maximize keep upstream's glyph
+			// maximize keep their glyph, in the dot's colour (the button's own, darkened; upstream:
+			// its own text colour)
 			@if $type == close {
 				&.#{$type}:hover, &.#{$type}:active {
 					color: transparent;
@@ -99,6 +100,9 @@ window.background.csd.nautilus-file-chooser .content-pane {
 					color: transparent;
 					background-image: orchis-mac-dot($c), _mac-dot(mix(black, $c, 25%));
 				}
+			} @else {
+				// minimize and maximize keep their glyph, in the dot's colour (generic/fixes-4.0)
+				@include mac-glyph-chromium-gtk4($type, $c, $orchis-mac-dot-shade, $orchis-mac-button-size, _mac-dot($c), _mac-dot(mix(black, $c, 25%)));
 			}
 			&.#{$type}:backdrop:hover > image.chromium, &.#{$type}:backdrop:active > image.chromium {
 				background-image: _mac-dot($titlebar-track);
@@ -122,9 +126,12 @@ window.background.csd.nautilus-file-chooser .content-pane {
 	}
 }
 
-// on hover and press a dot in place of the glyph, in the button's colour darkened
-// (orchis-mac-dot, fixes-variables); on backdrop neither (Chromium: above)
+// on hover and press the close glyph becomes a dot (orchis-mac-dot, fixes-variables); minimize and
+// maximize keep their glyph, in the dot's colour (mac-glyphs-gtk4, generic/fixes-4.0); on backdrop
+// neither (Chromium: above)
 @if $orchis-mac-buttons {
+	@include mac-glyphs-gtk4($orchis-mac-dot-shade);
+
 	windowcontrols, navigation-split-view headerbar windowcontrols {
 		.background &, .csd &, .background.csd &, &, &.start {
 			@each $type, $c in (close: $titlebutton-close) {
@@ -132,17 +139,19 @@ window.background.csd.nautilus-file-chooser .content-pane {
 					// the dot comes with the hover, not after upstream's 75ms (button) / 1200ms (ripple)
 					&, > image { transition: all $orchis-mac-dot-transition ease-out; }
 
-					&:hover, &:active {
-						color: transparent;
-
-						> image {
+					@if $type == close {
+						&:hover, &:active {
 							color: transparent;
-							background-image: orchis-mac-dot($c);
+
+							> image {
+								color: transparent;
+								background-image: orchis-mac-dot($c);
+							}
 						}
-					}
-					&:backdrop:hover, &:backdrop:active {
-						> image {
-							background-image: none;
+						&:backdrop:hover, &:backdrop:active {
+							> image {
+								background-image: none;
+							}
 						}
 					}
 				}

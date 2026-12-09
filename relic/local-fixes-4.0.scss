@@ -133,9 +133,11 @@ headerbar .linked:not(.vertical) > entry:not(:only-child) + button {
 // & co.), a transparent image over the coloured button in the new one (Catppuccin, Vague), so the
 // dot sits on the circle either way, and on the image Chromium draws as well (2026-11-18)
 @if $relic-mac-buttons {
+	@include mac-glyphs-gtk4($relic-mac-dot-shade);
+
 	windowcontrols, navigation-split-view headerbar windowcontrols {
 		.background &, .csd &, .background.csd &, &, &.start {
-			@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max, close: $titlebutton-close) {
+			@each $type, $c in (close: $titlebutton-close) {
 				> button.#{$type}:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) {
 					// the dot comes with the hover, not after upstream's transition
 					&, > image { transition: all $relic-mac-dot-transition ease-out; }
@@ -156,17 +158,6 @@ headerbar .linked:not(.vertical) > entry:not(:only-child) + button {
 								color: transparent;
 								background-image: none;
 							}
-						}
-					} @else {
-						&:hover, &:active {
-							color: mix(black, $c, $relic-mac-dot-shade);
-
-							> image { color: mix(black, $c, $relic-mac-dot-shade); }
-						}
-						&:backdrop:hover, &:backdrop:active {
-							color: transparent;
-
-							> image { color: transparent; }
 						}
 					}
 				}
@@ -267,21 +258,14 @@ headerbar .linked:not(.vertical) > entry:not(:only-child) + button {
 
 					> image.chromium { color: transparent; }
 				}
-			} @else {
-				// the glyph on hover and press, in the dot's colour (the button's own, darkened): the
-				// rule above would leave the button's currentColor transparent, which Chromium draws the
-				// image in, with the generic glyph alpha
-				$_glyph: mix(black, $c, $relic-mac-dot-shade);
-				&.#{$type}:hover, &.#{$type}:active {
-					color: $_glyph;
-
-					> image.chromium {
-						color: if(variable-exists("chromium-gtk4-glyph-alpha"), unquote("alpha(#{$_glyph}, #{$chromium-gtk4-glyph-alpha})"), $_glyph);
-					}
-				}
 			}
 			&.#{$type}:active > image.chromium {
 				background-image: $_pressed;
+			}
+			@if $type != close {
+				// minimize and maximize keep their glyph, in the dot's colour (generic/fixes-4.0); after
+				// the rule above, which it outranks only by coming later
+				@include mac-glyph-chromium-gtk4($type, $c, $relic-mac-dot-shade, $relic-mac-button-size, _relic-mac-circle($c), $_pressed);
 			}
 			&.#{$type}:backdrop > image.chromium {
 				background-image: $_backdrop;

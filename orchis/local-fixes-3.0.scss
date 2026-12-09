@@ -49,29 +49,29 @@
 	}
 }
 
-// on hover and press a dot in place of the glyph, in the button's colour darkened
-// (orchis-mac-dot, fixes-variables), also over Firefox's and Electron's glyph images
-// (default-decoration); on backdrop neither. GTK3 rasterises a gradient's stops ~3px soft, so the
-// dot is the button's own circle in the dot colour, covered by an inset ring (cairo, antialiased
-// 1px) in the button colour, at once (no transition)
+// on hover and press the close glyph becomes a dot (orchis-mac-dot, fixes-variables); minimize and
+// maximize keep their glyph, in the dot's colour (mac-glyphs-gtk3, generic/fixes-3.0); neither on
+// backdrop. GTK3 rasterises a gradient's stops ~3px soft, so the dot is the button's own circle in
+// the dot colour, covered by an inset ring (cairo, antialiased 1px) in the button colour, at once
+// (no transition)
 @if $orchis-mac-buttons {
 	// `headerbar button...` like upstream's own rule (min 16px), which this must outrank
+	@include mac-glyphs-gtk3($orchis-mac-dot-shade, "assets/scalable/", "-symbolic", $orchis-mac-button-size, "headerbar ");
+
 	headerbar button.titlebutton:not(.suggested-action):not(.destructive-action),
 	.background.csd headerbar.titlebar.default-decoration button.titlebutton:not(.suggested-action):not(.destructive-action) {
-		@each $type, $c in (close: $titlebutton-close) {
-			&.#{$type} {
-				transition: none;
+		&.close {
+			transition: none;
 
-				&:hover:not(:backdrop), &:active:not(:backdrop) {
-					color: transparent;
-					background-color: mix(black, $c, $orchis-mac-dot-shade);
-					background-image: none;
-					box-shadow: inset 0 0 0 ($orchis-mac-button-size - $orchis-mac-dot-size) / 2 $c;
-				}
-				&:backdrop:hover, &:backdrop:active {
-					color: transparent;
-					background-image: none;
-				}
+			&:hover:not(:backdrop), &:active:not(:backdrop) {
+				color: transparent;
+				background-color: mix(black, $titlebutton-close, $orchis-mac-dot-shade);
+				background-image: none;
+				box-shadow: inset 0 0 0 ($orchis-mac-button-size - $orchis-mac-dot-size) / 2 $titlebutton-close;
+			}
+			&:backdrop:hover, &:backdrop:active {
+				color: transparent;
+				background-image: none;
 			}
 		}
 	}

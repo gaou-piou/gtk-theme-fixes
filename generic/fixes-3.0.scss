@@ -575,3 +575,66 @@ $_chromium-tab-lift: if(variable-exists("chromium-active-tab-lift"), $chromium-a
 	&:first-child { border-top-left-radius: inherit; }
 	&:last-child { border-top-right-radius: inherit; }
 }
+
+// The glyphs of the mac window buttons that stay glyphs (minimize, maximize), for the themes with
+// mac buttons (`@include mac-glyphs-gtk3(...)` in their local-fixes-3.0). Upstream draws them white
+// on hover and press (black at 50% in Dracula); here they take the dot's colour, the button's own
+// darkened by $shade, none in a backdrop window. $svg: the theme's glyph files, relative to
+// gtk-3.0/, `url` of each = "#{$dir}minimize#{$suffix}.svg" (and maximize, unmaximize).
+//   - the GTK3 buttons draw the glyph as the image child, in `color`;
+//   - Firefox's and Electron's (default-decoration) are hard-coloured svg backgrounds: -gtk-recolor
+//     paints the same file in `color`; the maximized window shows unmaximize;
+//   - Electron's buttons (`.chromium`) draw their own glyph, the icon theme's, in `color`, so they
+//     get no svg under it (it showed as a second bar);
+//   - that icon is 16px whatever the circle: $size scales it with the circle ($prefix: the theme's
+//     `headerbar ` where upstream's button rule needs outranking, see Orchis).
+// The close button's dot is the theme's own (its gradient and ring), not here.
+@mixin mac-glyphs-gtk3($shade, $dir, $suffix: "", $size: 16px, $prefix: "") {
+	$_b: "button.titlebutton:not(.suggested-action):not(.destructive-action)";
+	$_dd: ".background.csd headerbar.titlebar.default-decoration #{$_b}";
+
+	@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max) {
+		#{$prefix}#{$_b}.#{$type}, #{$_dd}.#{$type}, window.background.chromium headerbar.titlebar #{$_b}.#{$type} {
+			transition: none;
+
+			&:hover:not(:backdrop), &:active:not(:backdrop) {
+				color: mix(black, $c, $shade);
+			}
+			&:backdrop:hover, &:backdrop:active {
+				color: transparent;
+				background-image: none;
+			}
+		}
+		#{$_dd}.#{$type}:hover:not(:backdrop), #{$_dd}.#{$type}:active:not(:backdrop) {
+			background-image: -gtk-recolor(url("#{$dir}#{$type}#{$suffix}.svg"));
+		}
+	}
+
+	.background.csd.maximized headerbar.titlebar.default-decoration #{$_b}.maximize,
+	.background.csd.fullscreen headerbar.titlebar.default-decoration #{$_b}.maximize,
+	.background.csd.tiled headerbar.titlebar.default-decoration #{$_b}.maximize {
+		&:hover:not(:backdrop), &:active:not(:backdrop) {
+			background-image: -gtk-recolor(url("#{$dir}unmaximize#{$suffix}.svg"));
+		}
+		&:backdrop:hover, &:backdrop:active {
+			background-image: none;
+		}
+	}
+
+	// after the svg rules: same specificity as the maximized one
+	#{$_dd}.chromium {
+		&.minimize, &.maximize {
+			&:hover:not(:backdrop), &:active:not(:backdrop) {
+				background-image: none;
+			}
+		}
+	}
+
+	@if $size != 16px {
+		window.background.chromium headerbar.titlebar #{$_b}.chromium {
+			&, image {
+				-gtk-icon-transform: scale($size / 16px);
+			}
+		}
+	}
+}

@@ -935,3 +935,82 @@ columnview.view > header > button {
 	@extend .nautilus-window !optional;
 }
 // themetest:file-chooser end
+
+// The glyphs of the mac window buttons that stay glyphs (minimize, maximize), for the themes with
+// mac buttons (local-fixes-4.0). Upstream draws them white on hover and press (black at 50% in
+// Dracula); they take the dot's colour instead, the button's own darkened by $shade, none in a
+// backdrop window. The close button's dot is the theme's own.
+@mixin mac-glyphs-gtk4($shade) {
+	windowcontrols, navigation-split-view headerbar windowcontrols {
+		.background &, .csd &, .background.csd &, &, &.start {
+			@each $type, $c in (minimize: $titlebutton-min, maximize: $titlebutton-max) {
+				$_glyph: mix(black, $c, $shade);
+
+				> button.#{$type}:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) {
+					&:hover, &:active {
+						color: $_glyph;
+
+						> image { color: $_glyph; }
+					}
+					&:backdrop:hover, &:backdrop:active {
+						color: transparent;
+
+						> image { color: transparent; }
+					}
+				}
+			}
+		}
+	}
+}
+
+// The glyph of a mac button as an svg data: url (GTK4 draws it as a background), in the colour $c,
+// for the circle of $size centred in the 16px box the icons are drawn in. An EVEN extent (about
+// half the circle: 6px in 14px) and 1-2px strokes on whole pixels keep it crisp, which a scaled
+// icon is not (half pixels blur it); minimize is a 2px bar, maximize an outlined square, restore
+// two (the back one faded).
+@function mac-glyph-svg($type, $c, $size: 14px, $restore: false) {
+	$_c: "#{$c}";
+	$_fill: if(str-index($_c, "#") == 1, "%23" + str-slice($_c, 2), $_c);
+	$_g: 2 * floor($size / 4px);
+	$_a: 8 - $_g / 2;
+	$_shape: "%3Crect x='#{$_a}' y='7' width='#{$_g}' height='2' rx='1' fill='#{$_fill}'/%3E";
+	@if $type == maximize and not $restore {
+		$_shape: "%3Crect x='#{$_a + .5}' y='#{$_a + .5}' width='#{$_g - 1}' height='#{$_g - 1}' rx='1' fill='none' stroke='#{$_fill}'/%3E";
+	} @else if $type == maximize {
+		$_shape: "%3Crect x='#{$_a + 2.5}' y='#{$_a - 1.5}' width='#{$_g - 2}' height='#{$_g - 2}' rx='1' fill='none' stroke='#{$_fill}' opacity='.4'/%3E%3Crect x='#{$_a + .5}' y='#{$_a + .5}' width='#{$_g - 2}' height='#{$_g - 2}' rx='1' fill='none' stroke='#{$_fill}'/%3E";
+	}
+	@return url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E#{$_shape}%3C/svg%3E");
+}
+
+// The same for Chromium and Helium's buttons: include it inside the theme's
+// `window.background.csd.chromium > ... > button.titlebutton.chromium` rule, once per type.
+// Chromium draws its icon at 16px whatever the circle, and no CSS can scale it (-gtk-icon-transform,
+// -gtk-icon-size and padding are ignored), so on hover and press the icon is hidden and the glyph
+// is drawn as the image node's background in the circle's size, over the circle ($circle, the
+// hover circle layers, $pressed, the pressed ones: the theme's own gradients). A maximized window
+// shows the restore glyph (Chromium adds `.maximized` to the window node).
+@mixin mac-glyph-chromium-gtk4($type, $c, $shade, $size, $circle, $pressed) {
+	$_glyph: mix(black, $c, $shade);
+
+	&.#{$type}:hover, &.#{$type}:active {
+		color: transparent;
+	}
+	&.#{$type}:hover > image.chromium {
+		color: transparent;
+		background-image: join(mac-glyph-svg($type, $_glyph, $size), $circle, comma);
+	}
+	&.#{$type}:active > image.chromium {
+		color: transparent;
+		background-image: join(mac-glyph-svg($type, $_glyph, $size), $pressed, comma);
+	}
+	@if $type == maximize {
+		@at-root #{selector-replace(&, "window.background.csd.chromium", "window.background.csd.chromium.maximized")} {
+			&.#{$type}:hover > image.chromium {
+				background-image: join(mac-glyph-svg($type, $_glyph, $size, true), $circle, comma);
+			}
+			&.#{$type}:active > image.chromium {
+				background-image: join(mac-glyph-svg($type, $_glyph, $size, true), $pressed, comma);
+			}
+		}
+	}
+}

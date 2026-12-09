@@ -199,7 +199,8 @@
 				background-image: _mac-dot($titlebar-track);
 			}
 			// the dot in place of the close glyph (colloid-mac-dot, fixes-variables); minimize and
-			// maximize keep upstream's glyph
+			// maximize keep their glyph, in the dot's colour (the button's own, darkened; upstream:
+			// white)
 			@if $type == close {
 				&.#{$type}:hover, &.#{$type}:active {
 					color: transparent;
@@ -212,6 +213,9 @@
 					color: transparent;
 					background-image: colloid-mac-dot($c), _mac-dot($_press), _mac-dot(mix($titlebar-text, $c, 25%));
 				}
+			} @else {
+				// minimize and maximize keep their glyph, in the dot's colour (generic/fixes-4.0)
+				@include mac-glyph-chromium-gtk4($type, $c, $colloid-mac-dot-shade, $colloid-mac-button-size, _mac-dot($c), (_mac-dot($_press), _mac-dot(mix($titlebar-text, $c, 25%))));
 			}
 			&.#{$type}:backdrop:hover > image.chromium, &.#{$type}:backdrop:active > image.chromium {
 				background-image: _mac-dot($titlebar-track);
@@ -258,9 +262,12 @@
 	}
 }
 
-// on hover and press a dot in place of the glyph, in the button's colour darkened
-// (colloid-mac-dot, fixes-variables); on backdrop neither (Chromium: above)
+// on hover and press the close glyph becomes a dot (colloid-mac-dot, fixes-variables); minimize and
+// maximize keep their glyph, in the dot's colour (mac-glyphs-gtk4, generic/fixes-4.0); on backdrop
+// neither (Chromium: above)
 @if $colloid-mac-buttons {
+	@include mac-glyphs-gtk4($colloid-mac-dot-shade);
+
 	windowcontrols, navigation-split-view headerbar windowcontrols {
 		.background &, .csd &, .background.csd &, &, &.start {
 			@each $type, $c in (close: $titlebutton-close) {
@@ -268,17 +275,19 @@
 					// the dot comes with the hover, not after upstream's 75ms (button) / 1200ms (ripple)
 					&, > image { transition: all $colloid-mac-dot-transition ease-out; }
 
-					&:hover, &:active {
-						color: transparent;
-
-						> image {
+					@if $type == close {
+						&:hover, &:active {
 							color: transparent;
-							background-image: colloid-mac-dot($c);
+
+							> image {
+								color: transparent;
+								background-image: colloid-mac-dot($c);
+							}
 						}
-					}
-					&:backdrop:hover, &:backdrop:active {
-						> image {
-							background-image: none;
+						&:backdrop:hover, &:backdrop:active {
+							> image {
+								background-image: none;
+							}
 						}
 					}
 				}
