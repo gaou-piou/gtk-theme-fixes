@@ -27,6 +27,9 @@ $headerbar-tab-margin: 3px;
 // ...and its rounded track (tabbar .box: 3px margin, 17px radius) stays behind the tabs there
 $headerbar-tab-track: true;
 
+// Ptyxis: the selected tab's cream fill is 3-9 levels off the palette's white track (generic fixes-4.0)
+$ptyxis-active-tab-fill: 0.1;
+
 // Nautilus sidebar rows: the row radius ($corner-radius, 14px with --round 14px) on both ends plus
 // a 2 * $space-size straight side (Jasper: 12px radius, 36px rows): 40px (32px read as pills)
 $nautilus-sidebar-row-height: 2 * $corner-radius + 2 * $space-size;

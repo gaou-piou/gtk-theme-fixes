@@ -52,6 +52,9 @@ $chromium-close-margin: 10px;
 // Chromium browsers (GTK mode): dim the inactive tab text, the tab backgrounds are all the same
 $chromium-inactive-tab-dim: 0.55;
 
+// Ptyxis: the selected tab's fill is 6 levels off the palette's white track (generic fixes-4.0)
+$ptyxis-active-tab-fill: 0.1;
+
 // Chromium menus: the hovered item is inset (generic), keep the 6px radius of popover.menu modelbutton
 $chromium-menu-item-radius: 6px;
 

@@ -765,6 +765,21 @@ window.ptyxis-window.has-tab-bar .visual-bell-area {
 	}
 }
 
+// Active tab in Ptyxis. Ptyxis paints its top bars in the terminal palette's colour (white in
+// the light GNOME palette) while a theme that fills the selected tab with one of its own opaque
+// colours (Graphite #faf6f2, MacTahoe #f5f5f5) puts it on a track a few % off that palette: the
+// two differ by 3-9 of 255 and no tab shows as the active one (user report 2026-12-14, measured
+// with tools/gtk-theme-check.py ptyxis). $ptyxis-active-tab-fill (0 < alpha <= 1) fills the
+// selected tab with that share of its own text colour instead, as libadwaita does, so it stands
+// out from whatever the palette is. Unset: the theme's fill.
+@if variable-exists("ptyxis-active-tab-fill") {
+	window.ptyxis-window tabbar tabbox > tabboxchild > tab {
+		&:checked, &:selected {
+			background-color: unquote("alpha(currentColor, #{$ptyxis-active-tab-fill})");
+		}
+	}
+}
+
 // Black Box packs its end buttons (new tab, exit fullscreen, menu) in its own GtkBox with
 // spacing 0, not in the AdwHeaderBar start/end boxes that every theme spaces (6px in all
 // families and Adwaita). With non-flat headerbar buttons (Lavanda) they touch each other.
