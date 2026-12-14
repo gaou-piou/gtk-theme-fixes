@@ -22,6 +22,8 @@ $button_fix_multiplier: 0.65 0.45;
 
 // Inline tab bar in headerbars (e.g. Black Box): (headerbar row height - button height) / 2
 $headerbar-tab-margin: 5px;
+// Ptyxis: the selected tab's white fill is 16 levels off the palette's track (generic fixes-4.0)
+$ptyxis-active-tab-fill: 0.1;
 // Vertical margin the theme puts on headerbar buttons (collapsed toolbars, e.g. Ptyxis with tabs)
 $headerbar-button-margin: 6px;
 
