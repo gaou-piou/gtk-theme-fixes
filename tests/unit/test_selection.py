@@ -1,6 +1,6 @@
 import pytest
 
-from tt import baseline, selection
+from tt import apps as appmod, baseline, selection
 from tt.apps import by_name
 
 
@@ -24,6 +24,8 @@ def env(tmp_path, monkeypatch):
     state = {'probe': BASE_PROBE, 'versions': versions}
     baseline._write('probe', 'T', BASE_PROBE)
     baseline._write('measure', 'T', {'env': {}, 'apps': {a: {'_version': 'v1'} for a in versions}})
+    # the host's installed apps must not leak in: every app counts as installed
+    monkeypatch.setattr(appmod.AppSpec, 'installed', lambda self: True)
     monkeypatch.setattr(selection, '_theme_ref', lambda theme, source: theme)
     monkeypatch.setattr(selection, '_probe', lambda ref: state['probe'])
     monkeypatch.setattr(selection, '_version', lambda app: state['versions'].get(app.name, 'v1'))
@@ -184,7 +186,7 @@ def test_missing_app_is_skipped_with_warning(env, monkeypatch):
 
 def test_missing_primary_is_replaced_by_same_kind(env, monkeypatch):
     from tt import apps as appmod
-    monkeypatch.setattr(appmod.AppSpec, 'installed', lambda self: self.name != 'bitwarden')
+    monkeypatch.setattr(appmod.AppSpec, 'installed', lambda self: self.name not in ('bitwarden', 'muster-agent'))
     jobs, warn = selection.select(['T'], tags={'electron'})
     assert names(jobs) == {'vesktop', 'nautilus'} and any('bitwarden' in w and 'vesktop' in w for w in warn)
 

@@ -1,5 +1,8 @@
+import subprocess
+
 import pytest
 
+from tt import apps
 from tt.apps import APPS, KINDS, by_name
 
 PRIMARY_KINDS = {'gtk4', 'gtk3', 'gtk3-dd', 'electron', 'electron-legacy', 'browser', 'browser-gtk3',
@@ -39,10 +42,23 @@ def test_signal_is_not_listed():
         by_name('signal')
 
 
-def test_version_resolves_wrappers():
+def test_version_resolves_wrappers(tmp_path, monkeypatch):
+    # a launcher script that execs an electronNN runtime: the version names both packages
+    wrapper = tmp_path / 'freetube'
+    wrapper.write_text('#!/bin/sh\nexec electron42 /usr/lib/freetube/app.asar "$@"\n')
+    wrapper.chmod(0o755)
+    monkeypatch.setattr(apps.shutil, 'which', lambda cmd: str(wrapper))
+
+    def fake_run(argv, **kw):
+        # pacman -Qo <path> names the owning package, pacman -Q <pkg> its version
+        out = 'freetube-git' if argv[1] == '-Qo' else f'{argv[-1]} 1.0-1'
+        return subprocess.CompletedProcess(argv, 0, out + '\n', '')
+
+    monkeypatch.setattr(apps.subprocess, 'run', fake_run)
+    apps._version.cache_clear()
     v = by_name('freetube').version()
-    assert 'freetube' in v and 'electron42' in v
-    assert by_name('chromium').version().startswith('ungoogled-chromium')
+    assert 'freetube' in v and 'electron42 1.0-1' in v
+    apps._version.cache_clear()
 
 
 PRIMARY = [a for a in APPS if a.primary]
