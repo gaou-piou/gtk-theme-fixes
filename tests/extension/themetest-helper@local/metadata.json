@@ -1,0 +1,6 @@
+{
+  "uuid": "themetest-helper@local",
+  "name": "themetest helper",
+  "description": "Window list, focus, placement and screenshots for the themetest headless sessions. Only ever enabled in those sessions.",
+  "shell-version": ["51"]
+}

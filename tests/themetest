@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""themetest: window-button regression checks for our GTK themes (see README.md).
+
+  themetest                      what changed since the baselines (probe + app versions)
+  themetest --tag browser        primary apps of a kind; --app NAME, --theme T, --family F, --all
+  themetest accept [--tag/--app/--theme] [--force]
+  themetest probe --theme T [--extra-css F] [--diff]
+  themetest sources [--init | --update [PKG]]
+  themetest remeasure [--run ID] [--skip-theme T]   stored screenshots, current detector
+"""
+import argparse
+import signal
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from tt import baseline, results  # noqa: E402
+from tt.apps import APPS  # noqa: E402
+
+
+def parser():
+    p = argparse.ArgumentParser(prog='themetest', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument('--theme', action='append', default=[])
+    p.add_argument('--family', action='append', default=[])
+    p.add_argument('--tag', action='append', default=[])
+    p.add_argument('--app', action='append', default=[])
+    p.add_argument('--all', action='store_true')
+    p.add_argument('--hover', action='store_true', help='also hover each window button: glyph on minimize/maximize, dot on close')
+    p.add_argument('--jobs', type=int)
+    p.add_argument('--source', default='build', help='build (default) | pkg:<makepkg dir> | installed')
+    sub = p.add_subparsers(dest='cmd')
+    a = sub.add_parser('accept', help='approve the last run as baseline')
+    for opt in ('--theme', '--tag', '--app'):
+        a.add_argument(opt, action='append', default=[])
+    a.add_argument('--force', action='store_true', help='also accept rule failures (decided exceptions)')
+    pr = sub.add_parser('probe', help='computed CSS of the theme, with rule locations')
+    pr.add_argument('--theme', required=True)
+    pr.add_argument('--extra-css')
+    pr.add_argument('--diff', action='store_true')
+    pr.add_argument('--source', default='build')
+    rm = sub.add_parser('remeasure', help="measure a run's screenshots again with the current detector")
+    rm.add_argument('--run', help='run id (default: the last run)')
+    rm.add_argument('--skip-theme', action='append', default=[])
+    s = sub.add_parser('sources', help='pinned upstream sources')
+    g = s.add_mutually_exclusive_group()
+    g.add_argument('--init', action='store_true')
+    g.add_argument('--update', nargs='?', const='', default=None, metavar='PKG')
+    return p
+
+
+def _apps_matching(tags, names):
+    if not tags and not names:
+        return None
+    return {a.name for a in APPS if a.name in names or tags & a.tags}
+
+
+def cmd_run(args):
+    if args.hover:
+        os.environ['TT_HOVER_CHECK'] = '1'
+    from tt import runner
+    from tt.build import fixes_unpublished
+    from tt.probe import probe
+    from tt.report import render, sheet
+    from tt.rules import check_rules
+    from tt.selection import select
+    jobs, warnings = select(args.theme or None, args.family, set(args.tag), set(args.app), args.all, args.source)
+    warnings += [f'gtk-theme-fixes, {p}: the packages do not build it yet' for p in fixes_unpublished()]
+    if not jobs:
+        for w in warnings:
+            print(f'! {w}')
+        print('nothing to test: no probe or app version change since the baselines')
+        return 0
+    for j in jobs:
+        print(f'{j.theme}: {", ".join(a.name for a in j.apps)}  ({"; ".join(j.reasons)})', flush=True)
+        if j.probe is None:
+            j.probe = probe(j.ref)
+    run = runner.run(jobs, args.jobs)
+    run.warnings = warnings
+    for j in jobs:
+        run.themes[j.theme].probe = j.probe
+    return report_run(run, {j.theme: j.rules for j in jobs})
+
+
+def report_run(run, rules_by_theme):
+    from tt.icons import icon_checks
+    from tt.menu import menu_checks
+    from tt.parity import parity_checks
+    from tt.report import render, sheet
+    from tt.round import round_checks
+    from tt.rules import RULES, check_rules
+    checks = {}
+    for theme, tr in run.themes.items():
+        rules = rules_by_theme.get(theme, set(RULES))
+        base = baseline.load(theme)['apps']
+        for name, a in tr.apps.items():
+            old = base.get(name, {}).get('_version')
+            if old and old != a.version:
+                run.warnings.append(f'{theme}/{name}: app version changed since the baseline ({old} -> {a.version})')
+        cs = (check_rules(theme, tr.apps) + baseline.compare(theme, tr.apps)
+              + parity_checks(theme, tr.probe) + round_checks(theme, tr.apps, tr.probe) + menu_checks(theme, tr.apps, tr.probe)
+              + icon_checks(theme, tr.apps, tr.probe))
+        checks[theme] = [c for c in cs if c.rule in rules or c.rule == 'baseline']
+    path = results.save(run)
+    print()
+    print(render(run, checks))
+    sh = sheet(run, checks, path.parent / 'sheet.png')
+    print(f'\nresults: {path}' + (f'\nsheet:   {sh}' if sh else ''))
+    return 1 if any(c.ok is False for cs in checks.values() for c in cs) else 0
+
+
+def cmd_remeasure(args):
+    from tt.remeasure import remeasure
+    old = results.load(results.RUNS / args.run / 'results.json') if args.run else results.load_last()
+    return report_run(remeasure(old, set(args.skip_theme)), {})
+
+
+def cmd_accept(args):
+    run = results.load_last()
+    done = baseline.accept(run, set(args.theme) or None, _apps_matching(set(args.tag), set(args.app)), args.force)
+    print('accepted: ' + (', '.join(done) or 'nothing'))
+    return 0
+
+
+def cmd_probe(args):
+    from tt.probe import diff, probe
+    from tt.selection import _theme_ref
+    ref = _theme_ref(args.theme, args.source)
+    p = probe(ref, extra_css=args.extra_css)
+    if not args.diff:
+        for k, v in sorted(p['nodes'].items()):
+            print(f'{k:42} margin {v["margin"]} padding {v["padding"]} min {v["min"]}'
+                  + (f' bounds {v["bounds"]}' if v.get('bounds') else ''))
+        return 0
+    other = probe(ref) if args.extra_css else baseline.load_probe(args.theme)
+    changed = diff(other, p)
+    for k in changed:
+        a, b = other['nodes'].get(k, {}), p['nodes'].get(k, {})
+        print(f'{k}:')
+        for f in ('margin', 'border', 'padding', 'min', 'bounds'):
+            if a.get(f) != b.get(f):
+                print(f'   {f}: {a.get(f)} -> {b.get(f)}')
+        for line in (b.get('style') or '').splitlines():
+            if any(line.startswith(f) for f in ('margin', 'padding', 'min-')):
+                print(f'      {line}')
+    print(f'{len(changed)} nodes changed')
+    return 0
+
+
+def cmd_sources(args):
+    from tt.build import pin_for, sources_update
+    from tt.recipes import RECIPES
+    if args.update is not None:
+        changed = sources_update(args.update or None)
+        print('updated: ' + (', '.join(changed) or 'nothing') + '\nrun themetest to see what the upstream change does')
+        return 0
+    for r in RECIPES.values():
+        pin = pin_for(r)
+        print(f'{r.package:32} {pin["commit"][:12]}  {pin.get("note", "")}')
+    return 0
+
+
+def _terminate(signum, frame):
+    # SIGTERM (a stopped background job) unwinds like Ctrl-C, so every Session stops its scope
+    raise KeyboardInterrupt
+
+
+def main(argv=None):
+    signal.signal(signal.SIGTERM, _terminate)
+    args = parser().parse_args(argv)
+    return {'accept': cmd_accept, 'probe': cmd_probe, 'sources': cmd_sources,
+            'remeasure': cmd_remeasure}.get(args.cmd, cmd_run)(args)
+
+
+if __name__ == '__main__':
+    sys.exit(main())

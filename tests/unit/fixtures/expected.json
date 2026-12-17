@@ -1,0 +1,294 @@
+{
+ "_doc": "Window buttons read by hand from x6 gridded crops of the 2026-10-22 prototype shots (window-relative px). The visible button is the theme's button background where it draws one, else the glyph. null = no recognisable window buttons in the left corner.",
+ "circles-nautilus.png": {
+  "side": 14,
+  "top": 15,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22,
+   22
+  ],
+  "note": "Catppuccin-Rosewater-Dark-MB, Nautilus"
+ },
+ "circles-chromium.png": {
+  "side": 20,
+  "top": 12,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   21,
+   21
+  ],
+  "note": "Catppuccin-Rosewater, Chromium --gtk-version=4, before the fix"
+ },
+ "backdrop-bitwarden.png": {
+  "side": 15,
+  "top": 15,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22,
+   22
+  ],
+  "note": "Bitwarden, an UNFOCUSED window (grey circles): documents the pre-fix state"
+ },
+ "fam-Catppuccin-Blue-Dark-MB-nautilus.png": {
+  "side": 14,
+  "top": 15,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22,
+   22
+  ]
+ },
+ "fam-Catppuccin-Blue-Dark-MB-chromium.png": {
+  "side": 20,
+  "top": 12,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   21,
+   21
+  ]
+ },
+ "fam-Colloid-nautilus.png": {
+  "side": 11,
+  "top": 12,
+  "size": [
+   22,
+   22
+  ],
+  "pitches": [
+   36,
+   36
+  ],
+  "note": "faint 22px circles around the glyphs"
+ },
+ "fam-Graphite-nautilus.png": {
+  "side": 18,
+  "top": 19,
+  "size": [
+   10,
+   10
+  ],
+  "pitches": [
+   36,
+   36
+  ],
+  "note": "glyphs only"
+ },
+ "fam-Fluent-round-nautilus.png": {
+  "side": 16,
+  "top": 17,
+  "size": [
+   10,
+   10
+  ],
+  "pitches": [
+   39,
+   38
+  ],
+  "note": "glyphs only"
+ },
+ "fam-Jasper-Blue-Dark-Dracula-nautilus.png": {
+  "side": 12,
+  "top": 13,
+  "size": [
+   22,
+   22
+  ],
+  "pitches": [
+   36,
+   36
+  ]
+ },
+ "fam-Jasper-Blue-Dark-Dracula-chromium.png": {
+  "side": 13,
+  "top": 10,
+  "size": [
+   18,
+   18
+  ],
+  "pitches": [
+   29,
+   29
+  ]
+ },
+ "fam-Lavanda-Dark-nautilus.png": {
+  "side": 8,
+  "top": 10,
+  "size": [
+   24,
+   24
+  ],
+  "pitches": [
+   38,
+   38
+  ]
+ },
+ "fam-Magnetic-nautilus.png": {
+  "side": 12,
+  "top": 13,
+  "size": [
+   22,
+   22
+  ],
+  "pitches": [
+   34,
+   34
+  ]
+ },
+ "fam-MacTahoe-Dark-solid-alt-chromium.png": {
+  "side": 16,
+  "top": 13,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   28,
+   28
+  ]
+ },
+ "fam-Gruvbox-Dark-chromium.png": {
+  "side": 12,
+  "top": 13,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22,
+   22
+  ],
+  "note": "unfocused: grey circles"
+ },
+ "fam-MacTahoe-Dark-solid-alt-nautilus.png": null,
+ "fam-Layan-nautilus.png": null,
+ "run-Lavanda-text-editor-active-left.png": {
+  "side": 8,
+  "top": 7,
+  "size": [
+   24,
+   24
+  ],
+  "pitches": [
+   38,
+   38
+  ],
+  "note": "full run 2026-10-22: faint 24px circles, the glyph-only reading (10px) was a detector bug"
+ },
+ "run-Lavanda-nautilus-active-left.png": {
+  "side": 8,
+  "top": 10,
+  "size": [
+   24,
+   24
+  ],
+  "pitches": [
+   38,
+   38
+  ]
+ },
+ "run-Magnetic-chromium-active-left.png": {
+  "side": 15,
+  "top": 9,
+  "size": [
+   22,
+   22
+  ],
+  "pitches": [
+   34,
+   34
+  ],
+  "note": "faint 22px circles, read as 8px glyphs before"
+ },
+ "run-Magnetic-nautilus-active-left.png": {
+  "side": 12,
+  "top": 13,
+  "size": [
+   22,
+   22
+  ],
+  "pitches": [
+   34,
+   34
+  ]
+ },
+ "run-Kanagawa-chromium-gtk3-active-left.png": {
+  "side": 15,
+  "top": 14,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22,
+   22
+  ],
+  "note": "was unmeasured"
+ },
+ "run-Layan-nautilus-active-left.png": {
+  "side": 74,
+  "top": 16,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   26,
+   26
+  ],
+  "note": "Layan puts the buttons after Nautilus' sidebar"
+ },
+ "run-Catppuccin-vesktop-active-left.png": {
+  "side": 15,
+  "top": 15,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22
+  ],
+  "n": 2,
+  "note": "two buttons: close and minimize"
+ },
+ "run-Colloid-gedit-active-left.png": {
+  "side": 10,
+  "top": 12,
+  "size": [
+   22,
+   22
+  ],
+  "pitches": [
+   36,
+   36
+  ]
+ },
+ "corner22-lxappearance.png": {
+  "side": 16,
+  "top": 16,
+  "size": [
+   16,
+   16
+  ],
+  "pitches": [
+   22,
+   22
+  ],
+  "note": "Catppuccin-Rosewater-Dark-MB with the 22px relic window corner, LXAppearance (GTK3 default decoration): the corner outline reaches 4px down, 1px from the side, and read as a button before the side EDGE rule (2026-11-18)"
+ }
+}

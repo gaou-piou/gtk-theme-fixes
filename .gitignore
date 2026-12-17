@@ -1,5 +1,4 @@
-# dev-only: the test harness, dev tools and backups stay on this machine (Syncthing), not in the repo
-/tests/
+# dev-only: dev tools and backups stay on this machine (Syncthing), not in the repo
 /tools/
 /backup/
 __pycache__/

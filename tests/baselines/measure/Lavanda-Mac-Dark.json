@@ -1,0 +1,62 @@
+{
+ "apps": {
+  "extension-prefs": {
+   "_version": "gnome-shell 1:51.1-1.1",
+   "active-left": {
+    "pitches": [],
+    "side": 15,
+    "size": [
+     14,
+     14
+    ],
+    "top": 15
+   },
+   "active-right": {
+    "pitches": [],
+    "side": 15,
+    "size": [
+     14,
+     14
+    ],
+    "top": 15
+   },
+   "backdrop-left": {
+    "pitches": [],
+    "side": 15,
+    "size": [
+     14,
+     14
+    ],
+    "top": 15
+   },
+   "backdrop-right": {
+    "pitches": [],
+    "side": 15,
+    "size": [
+     14,
+     14
+    ],
+    "top": 15
+   }
+  }
+ },
+ "env": {
+  "settings": {
+   "antialiasing": "grayscale",
+   "cursor_size": 24,
+   "cursor_theme": "Adwaita",
+   "font": "Inter Variable 11",
+   "hinting": "slight",
+   "icon_theme": "Tela-circle-dracula-dark",
+   "rgba": "rgb",
+   "text_scaling": 1.0
+  },
+  "versions": {
+   "gnome-shell": "GNOME Shell 51.1",
+   "gtk3": "gtk3 1:3.24.52-2.1",
+   "gtk4": "gtk4 1:4.24.1-1.1",
+   "libadwaita": "libadwaita 1:1.10.0-1.1",
+   "mutter": "mutter 51.1-1"
+  }
+ }
+}

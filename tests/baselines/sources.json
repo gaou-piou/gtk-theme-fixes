@@ -1,0 +1,104 @@
+{
+ "colloid-gtk-theme-fixed-git": {
+  "commit": "fe11342f37f124f1b29d44cf33e9a06053f4bba2",
+  "extra": {},
+  "note": "installed pkgver 2026.08.08.r3.gfe11342"
+ },
+ "fluent-gtk-theme-fixed-git": {
+  "commit": "7a49a464b0188c340101c52965c18190b1c694cf",
+  "extra": {
+   "wallpaper": "0820eab36e572da233ba99b31d37cd0d74ceb1d2"
+  },
+  "note": "installed pkgver 2025.04.17.r44.g7a49a46"
+ },
+ "graphite-gtk-theme-fixed-git": {
+  "commit": "364173f47407164948788e4abb5e2eb46600f71a",
+  "extra": {},
+  "note": "last commit until 2026-08-24 15:14:59 +0000 (installed pkgver 2026.08.24.1514)"
+ },
+ "jasper-gtk-theme-fixed-git": {
+  "commit": "ec9f301ee664e59148cff556c2b15fab14d107ce",
+  "extra": {},
+  "note": "installed pkgver r121.ec9f301"
+ },
+ "lavanda-gtk-theme-fixed-git": {
+  "commit": "108131a7b06a411fd011c30bd01b009e570764ae",
+  "extra": {},
+  "note": "installed pkgver 2024.04.28.r17.g108131a"
+ },
+ "layan-gtk-theme-fixed-git": {
+  "commit": "745bf9ad74ddd2540c8917965c1130ffedeff5a3",
+  "extra": {},
+  "note": "installed pkgver 2023052345g745bf9a"
+ },
+ "mactahoe-gtk-theme-fixed-git": {
+  "commit": "1e45e19f510edb8cde18fa84d6cd5319f60b086b",
+  "extra": {},
+  "note": "installed pkgver 2026.09.10.r7.g1e45e19"
+ },
+ "magnetic-gtk-theme-fixed-git": {
+  "commit": "6d315e6374cf0947c2dcaa50bf10bd2b264cc550",
+  "extra": {},
+  "note": "installed pkgver r53.6d315e6"
+ },
+ "orchis-theme-fixed-git": {
+  "commit": "a4c48a425e63808345e824495964bd9c2f462e04",
+  "extra": {},
+  "note": "installed pkgver 2026.07.07.r5.ga4c48a42"
+ },
+ "orianin-gtk-theme-fixed-git": {
+  "commit": "5cfdf21c72200bf4c2f0adb2ac0f002d23590313",
+  "extra": {},
+  "note": "upstream HEAD at first fetch"
+ },
+ "relic-catppuccin-gtk-theme": {
+  "commit": "a0f69cc33299dc97267c3507fe8a001aecc46b0f",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Catppuccin-GTK-Theme"
+ },
+ "relic-everforest-gtk-theme": {
+  "commit": "9b8be4d6648ae9eaae3dd550105081f8c9054825",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Everforest-GTK-Theme"
+ },
+ "relic-gruvbox-gtk-theme": {
+  "commit": "578cd220b5ff6e86b078a6111d26bb20ec8c733f",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Gruvbox-GTK-Theme"
+ },
+ "relic-kanagawa-gtk-theme": {
+  "commit": "55ca4ba249eba21f861b9866b71ab41bb8930318",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Kanagawa-GKT-Theme"
+ },
+ "relic-material-gtk-theme": {
+  "commit": "55f4639ad6a9128f885305a60d230c5842711259",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Material-GTK-Themes"
+ },
+ "relic-nightfox-gtk-theme": {
+  "commit": "f0212f2aa0d3d6cc0b313020d2d0122f313eafc9",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Nightfox-GTK-Theme"
+ },
+ "relic-osaka-gtk-theme": {
+  "commit": "0faa853682a45868c9e08a5354a4761a187cf101",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Osaka-GTK-Theme"
+ },
+ "relic-rosepine-gtk-theme": {
+  "commit": "c4fdfa62a9eb6941a36b2cd5026fc64123aaa0dd",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Rose-Pine-GTK-Theme"
+ },
+ "relic-tokyonight-gtk-theme": {
+  "commit": "6c340e058e84c1975a038a8e5d1e384477225dc0",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Tokyonight-GTK-Theme"
+ },
+ "relic-vague-gtk-theme": {
+  "commit": "a2e5b05f8bb0137cfb71c9fadd546888c0a7337a",
+  "note": "relic PKGBUILD _commit",
+  "repo": "Vague-GTK-Theme"
+ }
+}

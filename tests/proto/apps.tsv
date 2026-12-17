@@ -1,0 +1,14 @@
+# name	kind	wait	command ({prof} = a fresh profile dir)
+nautilus	gtk4	5	nautilus --new-window /tmp
+text-editor	gtk4	5	gnome-text-editor --new-window
+gedit	gtk3	5	gedit --new-window
+lxappearance	gtk3-dd	5	lxappearance
+chromium	browser	9	chromium --user-data-dir={prof} --password-store=basic --no-first-run --no-default-browser-check about:blank
+brave	browser	9	brave --user-data-dir={prof} --password-store=basic --no-first-run --no-default-browser-check about:blank
+helium	browser	9	helium-browser --user-data-dir={prof} --password-store=basic --no-first-run --no-default-browser-check about:blank
+chrome	browser	9	google-chrome-stable --user-data-dir={prof} --password-store=basic --no-first-run --no-default-browser-check about:blank
+freetube	electron	12	freetube
+vesktop	electron	12	vesktop
+bitwarden	electron	12	bitwarden
+signal	electron	12	signal-desktop
+code	electron	12	code --new-window --user-data-dir={prof}

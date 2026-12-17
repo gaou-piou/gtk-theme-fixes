@@ -1,0 +1,1078 @@
+{
+ "apps": {
+  "bitwarden": {
+   "_version": "bitwarden-bin 2026.10.0-1 Electron/43.5.0",
+   "active-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "bitwarden@gtk3": {
+   "_version": "bitwarden-bin 2026.10.0-1 Electron/43.5.0",
+   "active-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "brave": {
+   "_version": "brave-bin 1:1.97.59-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   }
+  },
+  "brave@gtk3": {
+   "_version": "brave-bin 1:1.97.59-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   }
+  },
+  "chrome": {
+   "_version": "google-chrome 156.0.8078.47-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   }
+  },
+  "chrome@gtk3": {
+   "_version": "google-chrome 156.0.8078.47-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   }
+  },
+  "chromium": {
+   "_version": "ungoogled-chromium-xdg 154.0.8037.97-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   }
+  },
+  "chromium@gtk3": {
+   "_version": "ungoogled-chromium-xdg 154.0.8037.97-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 8
+   }
+  },
+  "extension-prefs": {
+   "_version": "gnome-shell 1:51.1-1.1",
+   "active-left": {
+    "pitches": [],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "freetube": {
+   "_version": "freetube-git 0.25.3.beta.r10801.efcd3ca-1 electron42 42.11.18-1",
+   "active-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "freetube@gtk3": {
+   "_version": "freetube-git 0.25.3.beta.r10801.efcd3ca-1 electron42 42.11.18-1",
+   "active-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     30,
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "gedit": {
+   "_version": "gedit 51.0-1.1",
+   "active-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "active-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   }
+  },
+  "gnome-extensions": {
+   "_version": "gnome-extensions-app 51alpha-1.1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "helium": {
+   "_version": "helium-browser-bin 0.20.1.1-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   }
+  },
+  "helium@gtk3": {
+   "_version": "helium-browser-bin 0.20.1.1-1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 8,
+    "size": [
+     24,
+     24
+    ],
+    "top": 5
+   }
+  },
+  "lxappearance": {
+   "_version": "lxappearance 0.6.4-3.1",
+   "active-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "active-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   }
+  },
+  "nautilus": {
+   "_version": "nautilus 51.1-1.1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "nautilus-chooser": {
+   "_version": "nautilus 51.1-1.1",
+   "active-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     38,
+     38
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  },
+  "sourcegit": {
+   "_version": "sourcegit-bin 2026.22-1",
+   "active-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "active-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   }
+  },
+  "tilix": {
+   "_version": "tilix-git 1.9.6.r72.g46b6a7c-3",
+   "active-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "active-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-left": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   },
+   "backdrop-right": {
+    "pitches": [
+     36,
+     36
+    ],
+    "side": 11,
+    "size": [
+     22,
+     22
+    ],
+    "top": 11
+   }
+  },
+  "vesktop": {
+   "_version": "vesktop 1.6.8-1 Electron/44.9.3",
+   "active-left": {
+    "pitches": [
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "active-right": {
+    "pitches": [
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-left": {
+    "pitches": [
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   },
+   "backdrop-right": {
+    "pitches": [
+     30
+    ],
+    "side": 10,
+    "size": [
+     24,
+     24
+    ],
+    "top": 10
+   }
+  }
+ },
+ "env": {
+  "settings": {
+   "antialiasing": "grayscale",
+   "cursor_size": 24,
+   "cursor_theme": "Adwaita",
+   "font": "Inter Variable 11",
+   "hinting": "slight",
+   "icon_theme": "Tela-circle-dracula-dark",
+   "rgba": "rgb",
+   "text_scaling": 1.0
+  },
+  "versions": {
+   "gnome-shell": "GNOME Shell 51.1",
+   "gtk3": "gtk3 1:3.24.52-2.1",
+   "gtk4": "gtk4 1:4.24.1-1.1",
+   "libadwaita": "libadwaita 1:1.10.0-1.1",
+   "mutter": "mutter 51.1-1"
+  }
+ }
+}
