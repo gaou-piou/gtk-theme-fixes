@@ -719,12 +719,29 @@ toolbarview > .bottom-bar .collapse-spacing headerbar {
 	padding-bottom: $_collapse-spacing;
 }
 
-// The same 3px under a tab bar that ends the top bar (Nautilus) added to the gap below the tabs: 10px
-// under 7px above and at the sides in relic, whose window background matches the bar
-// (2026-11-19). The tab bar reaches over it, so the tab box's gap alone spaces the tabs from the
-// content, whatever colour the window shows there. Folder tabs (Fluent) already did.
-toolbarview > .top-bar .collapse-spacing tabbar:last-child {
-	margin-bottom: -$_collapse-spacing;
+// The 3px under the last bar of a top bar is not painted by anything the themes style: they colour
+// the headerbar, not the box, so the strip showed the window behind it, between the headerbar and
+// the shadow libadwaita draws at the top of the scrolled content (`scrolledwindow > undershoot.top`,
+// inside the content, so it cannot reach up into the strip): a gap under the headerbar while
+// scrolling (GNOME Extensions, Settings; Lavanda, Colloid, MacTahoe, Magnetic, Rosepine, Graphite,
+// Fluent; user report 2026-12-17). Drop the padding, so the content and its shadow start at the
+// headerbar. What sat in it keeps its space:
+// - a tab bar that ends the top bar (Nautilus) reached over it with a negative margin, so the tab
+//   box's gap alone spaced the tabs from the content (relic, whose window background matches the
+//   bar: 10px under 7px above and at the sides, 2026-11-19; Fluent's folder tabs already did): the
+//   pull goes, the net is the same;
+// - an open search bar spaces its entry from the content by this padding, which the revealed box
+//   takes over as a margin (only while it is revealed: a hidden search bar adds nothing).
+toolbarview > .top-bar .collapse-spacing {
+	padding-bottom: 0;
+
+	tabbar:last-child {
+		margin-bottom: 0;
+	}
+
+	searchbar:last-child > revealer > box {
+		margin-bottom: $_collapse-spacing;
+	}
 }
 
 // Ptyxis moves that padding inside its .visual-bell-area (app CSS, same selector minus the
@@ -742,7 +759,7 @@ fullscreenbox > toolbarview > revealer.top-bar > windowhandle > box.collapse-spa
 	// Fluent pulls a collapsed tab bar 3px down (`.collapse-spacing tabbar { margin-bottom: -3px }`)
 	// over the bar's bottom padding, so its tabs meet the content. Here that padding is gone, and
 	// the tabs reached 3px into the terminal (user report 2026-11-17). Nothing to pull over; also
-	// for the generic `tabbar:last-child` pull above (it outranked a plain tabbar here, 2026-11-19).
+	// for the `tabbar:last-child` rule above (it outranked a plain tabbar here, 2026-11-19).
 	tabbar, tabbar:last-child {
 		margin-top: 0;
 		margin-bottom: 0;
