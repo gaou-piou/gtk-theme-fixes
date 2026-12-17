@@ -55,26 +55,45 @@ headerbar, stack, leaflet,
 }
 
 $_gtk3-headerbar-entry-height: if(variable-exists("gtk3-headerbar-entry-height"), $gtk3-headerbar-entry-height, if(variable-exists("headerbar-button-height"), $headerbar-button-height, null));
+// The height the header bar gives its buttons: the content height of the bar (set below to
+// $headerbar-height less the padding that makes up the difference to the row) less the buttons'
+// vertical margins. It is $headerbar-button-height, unless the bar is too short for it with the
+// margins (Orchis, Orianin: 48px bar, 6px margins, 38px buttons: 36px), 2026-12-17.
+$_gtk3-headerbar-button-height: null;
+@if variable-exists("headerbar-button-height") and variable-exists("headerbar-height") {
+	$_hb-vpad: max(0px, floor(($headerbar-height - ($headerbar-button-height + 2 * $_fix-size)) / 2));
+	$_gtk3-headerbar-button-height: $headerbar-height - 2 * $_hb-vpad - 2 * $_fix-size;
+} @else if variable-exists("headerbar-button-height") {
+	$_gtk3-headerbar-button-height: $headerbar-button-height;
+}
+$_gtk3-headerbar-image-button-hpadding: if(variable-exists("gtk3-headerbar-image-button-hpadding"), $gtk3-headerbar-image-button-hpadding, if($_gtk3-headerbar-button-height, floor(($_gtk3-headerbar-button-height - 24px) / 2), null));
 $_gtk3-headerbar-entry-vpadding: if(variable-exists("gtk3-headerbar-entry-vpadding"), $gtk3-headerbar-entry-vpadding, 0);
 
 headerbar.titlebar, headerbar.default-decoration, headerbar {
 	// min-height: 6 * $_fix-size;
 	min-height: calc(1.7rem + #{2*$_fix-size});
-	// Square image buttons: Fluent's `.titlebar button:not(.titlebutton)` padding is
-	// ($medium-size - 24px) / 2 by ($medium-size - 16px) / 2, sized for a 16px wide content, but an
-	// image button is 24px wide (`button.image-button { min-width: 24px }`): 40x32 in GTK3 header
-	// bars (Tilix, gedit) while its GTK4 ones are 32x32, 2026-10-31.
-	// $gtk3-headerbar-image-button-hpadding = their left and right padding; unset: the theme's.
-	@if variable-exists("gtk3-headerbar-image-button-hpadding") {
-		button.image-button:not(.suggested-action):not(.destructive-action):not(.titlebutton) {
-			padding-left: $gtk3-headerbar-image-button-hpadding;
-			padding-right: $gtk3-headerbar-image-button-hpadding;
+	// Square icon buttons, 2026-12-17: an image button is 24px wide (`button.image-button {
+	// min-width: 24px }`) plus the theme's side padding, which is sized for a 16px content in some
+	// (Fluent's `.titlebar button:not(.titlebutton)`: 40x32 in GTK3 header bars (Tilix, gedit) while
+	// its GTK4 ones are 32x32) and not square in others (Colloid 34x36, Graphite and Magnetic 36x38,
+	// Orchis 36x40, Lavanda 34x34 but its menu button 32x34). The row stretches the buttons to
+	// $_gtk3-headerbar-button-height, so the width is made the same: 24px min-width and
+	// ($_gtk3-headerbar-button-height - 24px) / 2 padding on each side, for the image buttons and for the
+	// icon-only toggle and menu buttons (GtkMenuButton with a bare image: gnome-terminal), which have
+	// no `.image-button` class and so no min-width. Labelled buttons are wider and keep it.
+	// $gtk3-headerbar-image-button-hpadding overrides the padding.
+	@if $_gtk3-headerbar-image-button-hpadding {
+		button.image-button:not(.text-button):not(.suggested-action):not(.destructive-action):not(.titlebutton),
+		button.toggle:not(.text-button):not(.suggested-action):not(.destructive-action):not(.titlebutton) {
+			min-width: 24px;
+			padding-left: $_gtk3-headerbar-image-button-hpadding;
+			padding-right: $_gtk3-headerbar-image-button-hpadding;
 		}
 		// Tilix' "+" (.session-new-button): its own application CSS sets 2px side padding, which
 		// the theme's cannot override, so the button was 32px wide next to its 34px siblings; its
 		// min-width, which Tilix leaves alone, makes up the difference, 2026-10-31
 		button.session-new-button {
-			min-width: calc(24px + 2 * #{$gtk3-headerbar-image-button-hpadding} - 2 * 2px);
+			min-width: calc(24px + 2 * #{$_gtk3-headerbar-image-button-hpadding} - 2 * 2px);
 		}
 	}
 	> button {
