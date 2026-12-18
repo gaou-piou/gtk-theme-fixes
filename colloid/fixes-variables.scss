@@ -173,3 +173,32 @@ $chromium-menu-item-radius: 6px;
 // bar box padding. The same gap goes above and below them (generic fixes-4.0, measured with
 // themetest tabgeom, 2026-11-19).
 $collapse-tab-gap: 6px;
+
+// GTK3 window buttons as a real GtkHeaderBar lays them out, measured once per button style with the
+// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Colloid-normal / Colloid-Dark, 2026-12-18). Read by the app-override block at the end of
+// generic/fixes-3.0.scss.
+$_gtk3-window-buttons-normal: (
+	left: (
+		close: (margin: 0 4px 0 8px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		minimize: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		maximize: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
+	),
+	right: (
+		minimize: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		maximize: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		close: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
+	)
+);
+$_gtk3-window-buttons-mac: (
+	left: (
+		close: (margin: 0 0 0 12px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		minimize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 10px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	),
+	right: (
+		minimize: (margin: 0 0 0 10px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		close: (margin: 0 8px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	)
+);
+$gtk3-window-buttons: if($colloid-mac-buttons, $_gtk3-window-buttons-mac, $_gtk3-window-buttons-normal);

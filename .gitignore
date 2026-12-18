@@ -1,4 +1,8 @@
-# dev-only: dev tools and backups stay on this machine (Syncthing), not in the repo
-/tools/
+# dev-only: dev tools and backups stay on this machine (Syncthing), not in the repo. The two the
+# TablePlus fix needs are the exception: the tool that measures a theme's window buttons for
+# fixes-variables.scss and paints them, and the wrapper that uses what the fixes compile
+/tools/*
+!/tools/gtk3-titlebuttons-user.py
+!/tools/tableplus-themed.sh
 /backup/
 __pycache__/

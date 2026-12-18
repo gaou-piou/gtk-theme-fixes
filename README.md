@@ -64,6 +64,21 @@ The theme names stay the same. Colloid and Orchis take the same `mac_buttons` va
 adds `$mac_buttons: 'true'` to the theme's `_options.scss`, and lavanda/local-fixes-3.0 / 4.0 paint
 the circles themselves (same size, gap, colours and dot).
 
+## Apps with their own header bar (TablePlus)
+
+An app that ships its own stylesheet (loaded at USER priority, above any theme) puts the window
+buttons where neither the theme nor the fixes meant them. For TablePlus the fixes compile, from
+each theme's measured `$gtk3-window-buttons` (per side and kind: margin, padding, size; made with
+`tools/gtk3-titlebuttons-user.py THEME [--dark] --measure`, once per button style, into
+`<theme>/fixes-variables.scss`), a block into the theme's GTK3 `gtk.css` between
+`app-override:tableplus begin` and `end`, under a class no window has. `tools/tableplus-themed.sh`
+(installed as `~/.local/bin/tableplus`) copies it from the installed theme into TablePlus'
+stylesheet through `G_RESOURCE_OVERLAYS`, with the theme's window-button painting, so the close
+button sits as far from the side as from the top, the buttons the theme's distance apart and the
+last one as far from the next widget. The app's own numbers (bar height, padding, spacing) are
+`$_app-overrides` in `generic/fixes-3.0.scss`. A theme or button style without
+`$gtk3-window-buttons` gets no block (the relic themes have none yet).
+
 ## Releases
 
 There are none: what is on `main` is what the next build of every theme gets, with no package

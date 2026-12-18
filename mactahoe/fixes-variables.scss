@@ -88,3 +88,19 @@ $gtk3-headerbar-entry-vpadding: 6px;
 // box is inset 6px, the tab box pulled back 3px. The same gap goes above and below them (generic
 // fixes-4.0, measured with themetest tabgeom, 2026-11-19).
 $collapse-tab-gap: 8px;
+
+// GTK3 window buttons as a real GtkHeaderBar lays them out, measured once with the theme loaded
+// (tools/gtk3-titlebuttons-user.py MacTahoe-Dark-solid-alt-pink --dark --measure, 2026-12-18; the
+// Light theme is the same). Read by the app-override block at the end of generic/fixes-3.0.scss.
+$gtk3-window-buttons: (
+	left: (
+		close: (margin: 0 1px 0 12px, padding: 0 0 0 0, min: 16px 16px, height: 16px),
+		minimize: (margin: 0 1px 0 1px, padding: 0 0 0 0, min: 16px 16px, height: 16px),
+		maximize: (margin: 0 10px 0 1px, padding: 0 0 0 0, min: 16px 16px, height: 16px)
+	),
+	right: (
+		minimize: (margin: 0 1px 0 10px, padding: 0 0 0 0, min: 16px 16px, height: 16px),
+		maximize: (margin: 0 1px 0 1px, padding: 0 0 0 0, min: 16px 16px, height: 16px),
+		close: (margin: 0 9px 0 1px, padding: 0 0 0 0, min: 16px 16px, height: 16px)
+	)
+);

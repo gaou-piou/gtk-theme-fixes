@@ -102,3 +102,19 @@ $gtk3-headerbar-image-button-hpadding: ($medium-size - 24px) / 2;
 
 // Chromium menus: the hovered item is inset (generic), keep the radius of popover modelbutton
 $chromium-menu-item-radius: $corner-radius;
+
+// GTK3 window buttons as a real GtkHeaderBar lays them out, measured once per button style with the
+// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Fluent-round-Dark, 2026-12-18). Read by the app-override block at the end of
+// generic/fixes-3.0.scss.
+$gtk3-window-buttons: (
+	left: (
+		close: (margin: 6px 4px 6px 3px, padding: 0 0 0 0, min: 26px 26px, height: 26px),
+		minimize: (margin: 6px 3px 6px 3px, padding: 0 0 0 0, min: 26px 26px, height: 26px),
+		maximize: (margin: 6px 3px 6px 3px, padding: 0 0 0 0, min: 26px 26px, height: 26px)
+	),
+	right: (
+		minimize: (margin: 6px 3px 6px 3px, padding: 0 0 0 0, min: 26px 26px, height: 26px),
+		maximize: (margin: 6px 3px 6px 3px, padding: 0 0 0 0, min: 26px 26px, height: 26px),
+		close: (margin: 6px 3px 6px 4px, padding: 0 0 0 0, min: 26px 26px, height: 26px)
+	)
+);

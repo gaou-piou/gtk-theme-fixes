@@ -104,3 +104,19 @@ $chromium-menu-item-radius: $corner-radius;
 // box padding 3px; 7px on the start side. The same gap goes above and below them (generic
 // fixes-4.0, measured with themetest tabgeom, 2026-11-19).
 $collapse-tab-gap: 6px;
+
+// GTK3 window buttons as a real GtkHeaderBar lays them out, measured once per button style with the
+// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Graphite-Dark, 2026-12-18). Read by the app-override block at the end of
+// generic/fixes-3.0.scss.
+$gtk3-window-buttons: (
+	left: (
+		close: (margin: 0 3px 0 8px, padding: 0 0 0 0, min: 24px 24px, height: 24px),
+		minimize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 24px 24px, height: 24px),
+		maximize: (margin: 0 6px 0 3px, padding: 0 0 0 0, min: 24px 24px, height: 24px)
+	),
+	right: (
+		minimize: (margin: 0 3px 0 6px, padding: 0 0 0 0, min: 24px 24px, height: 24px),
+		maximize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 24px 24px, height: 24px),
+		close: (margin: 0 5px 0 3px, padding: 0 0 0 0, min: 24px 24px, height: 24px)
+	)
+);

@@ -657,3 +657,77 @@ $_chromium-tab-lift: if(variable-exists("chromium-active-tab-lift"), $chromium-a
 		}
 	}
 }
+
+// Apps that restyle every button and set their own header bar (TablePlus): window buttons placed by
+// the same rules as above (outer button as far from the side as from the top, the theme's distance
+// between buttons, the last one as far from the next widget as from the side), 2026-12-18.
+// An app's stylesheet is loaded at USER priority, above the theme (THEME), so none of the rules above
+// reach it. This block is for the app's wrapper (tableplus-themed.sh): it sits under a class no
+// window has, so it matches nothing here, and the wrapper copies it from the installed theme's
+// gtk.css between the two marker comments into the app's stylesheet (resource overlay), where the
+// class is dropped and the `:not(.tt-boostN)` suffixes win on specificity over the app's own rules.
+// $gtk3-window-buttons: a theme's measured GtkHeaderBar window buttons (tools/gtk3-titlebuttons-user.py
+// THEME --measure): per side and kind (the theme's order, close outermost) margin, padding, min size
+// and box height, in px. A theme without it gets no block.
+// An app: its bar's height (the buttons are centred in it), the bar's horizontal padding and the
+// spacing it puts between the bar's children (GTK's own is 6px; the difference comes out of the
+// buttons' inner margins, so the distance between buttons stays the theme's, as far as the
+// margins reach: a theme with none ends 1px per spacing px over).
+$_app-overrides: (
+	tableplus: (bar-height: 54px, bar-padding: 8px, spacing: 8px)
+);
+$_app-boost: 8;
+
+@function _app-boost($n: $_app-boost) {
+	$s: "";
+	@for $i from 1 through $n {
+		$s: $s + ":not(.tt-boost#{$i})";
+	}
+	@return unquote($s);
+}
+
+@mixin _app-window-buttons($app, $bar-height, $bar-padding, $spacing) {
+	$cut: max(0px, $spacing - 6px);
+	$half: ceil($cut / 2);
+	$b: _app-boost();
+
+	/* app-override:#{$app} begin */
+	@each $side, $kinds in $gtk3-window-buttons {
+		$first: nth(map-values($kinds), 1);
+		$height: map-get($first, height);
+		$vmargin: nth(map-get($first, margin), 1) + nth(map-get($first, margin), 3);
+		// a theme whose buttons carry vertical margins makes the bar taller than the app's
+		$bar: max($bar-height, $height + $vmargin + 2 * $bar-padding);
+		$gap: floor(($bar - $height) / 2) - $_titlebutton-gap-offset;
+		$edge: if($side == left, first-child, last-child);
+		$facing: if($side == left, last-child, first-child);
+		$edge-side: if($side == left, left, right);
+		$facing-side: if($side == left, right, left);
+
+		@each $kind, $v in $kinds {
+			$m: map-get($v, margin);
+			$p: map-get($v, padding);
+			$min: map-get($v, min);
+			$sel: ".app-override-#{$app} headerbar box.#{$side} > button.titlebutton.#{$kind}#{$b}";
+			#{$sel} {
+				min-width: nth($min, 1);
+				min-height: nth($min, 2);
+				margin: nth($m, 1) (nth($m, 2) - min(nth($m, 2), $half)) nth($m, 3) (nth($m, 4) - min(nth($m, 4), $half));
+				padding: $p;
+			}
+			#{$sel}:#{$edge} {
+				margin-#{$edge-side}: max(0px, $gap - $bar-padding);
+			}
+			#{$sel}:#{$facing} {
+				margin-#{$facing-side}: max(0px, $gap - $spacing);
+			}
+		}
+	}
+	/* app-override:#{$app} end */
+}
+
+@if variable-exists("gtk3-window-buttons") {
+	@each $app, $v in $_app-overrides {
+		@include _app-window-buttons($app, map-get($v, bar-height), map-get($v, bar-padding), map-get($v, spacing));
+	}
+}

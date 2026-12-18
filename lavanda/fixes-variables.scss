@@ -148,3 +148,32 @@ $chromium-gtk3-button-margin: null;
 	$chromium-gtk3-side: 12px + $_mac-shrink !global;
 	$electron-gtk3-side: 14px + $_mac-shrink !global;
 }
+
+// GTK3 window buttons as a real GtkHeaderBar lays them out, measured once per button style with the
+// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Lavanda-Dark / Lavanda-Mac-Dark, 2026-12-18). Read by the app-override block at the end of
+// generic/fixes-3.0.scss.
+$_gtk3-window-buttons-normal: (
+	left: (
+		close: (margin: 0 0 0 9px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		minimize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 9px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	),
+	right: (
+		minimize: (margin: 0 0 0 9px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		close: (margin: 0 9px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	)
+);
+$_gtk3-window-buttons-mac: (
+	left: (
+		close: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
+		minimize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
+		maximize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px)
+	),
+	right: (
+		minimize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
+		maximize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
+		close: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px)
+	)
+);
+$gtk3-window-buttons: if($lavanda-mac-buttons, $_gtk3-window-buttons-mac, $_gtk3-window-buttons-normal);
