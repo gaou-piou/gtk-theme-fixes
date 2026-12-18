@@ -142,11 +142,21 @@ def extract(css_file, n_boost=0):
 def measure_buttons(theme, dark, layout):
     """{side: [(kind, margin(t,r,b,l), padding, min(w,h), box height)]} of a real GtkHeaderBar's window
     buttons with the theme loaded, in layout order (GTK, not a CSS parse: the cascade is the theme's)"""
+    # GTK finds a theme by name in its own search path, so an installed theme of the same name (or none: the
+    # default theme) would be measured instead of this directory: link it under a name of its own
+    import atexit
+    import shutil
+    import tempfile
+    link = Path(tempfile.mkdtemp(prefix='tt-measure-')) / 'themes'
+    link.mkdir()
+    (link / 'tt-measure').symlink_to(theme.resolve())
+    atexit.register(shutil.rmtree, link.parent, ignore_errors=True)
+    os.environ['XDG_DATA_HOME'] = str(link.parent)           # before GLib reads it
     import gi
     gi.require_version('Gtk', '3.0')
     from gi.repository import Gtk
     st = Gtk.Settings.get_default()
-    st.set_property('gtk-theme-name', theme.name)
+    st.set_property('gtk-theme-name', 'tt-measure')
     st.set_property('gtk-application-prefer-dark-theme', dark)
     st.set_property('gtk-decoration-layout', layout)
     win = Gtk.Window()

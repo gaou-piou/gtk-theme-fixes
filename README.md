@@ -77,7 +77,7 @@ stylesheet through `G_RESOURCE_OVERLAYS`, with the theme's window-button paintin
 button sits as far from the side as from the top, the buttons the theme's distance apart and the
 last one as far from the next widget. The app's own numbers (bar height, padding, spacing) are
 `$_app-overrides` in `generic/fixes-3.0.scss`. A theme or button style without
-`$gtk3-window-buttons` gets no block (the relic themes have none yet).
+`$gtk3-window-buttons` gets no block (the relic themes have one only with the mac buttons).
 
 ## Releases
 

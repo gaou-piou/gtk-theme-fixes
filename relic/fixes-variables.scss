@@ -12,6 +12,22 @@ $relic-mac-buttons: if(variable-exists("window_button"), $window_button == 'mac'
 // so there the circle is a gradient in it (local-fixes-4.0). Unused with the normal buttons.
 $relic-mac-button-size: 14px;
 $_relic-titlebutton-size: if($relic-mac-buttons, $relic-mac-button-size, 16px);
+// Measured GtkHeaderBar window buttons of the mac circles (tools/gtk3-titlebuttons-user.py
+// <Relic theme> --dark --measure, 2026-12-18; the same in all ten relic themes at 14px). Read by the
+// app-override block at the end of generic/fixes-3.0.scss. Normal buttons: none measured (null).
+$_gtk3-window-buttons-mac: (
+	left: (
+		close: (margin: 0 0 0 10px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		minimize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 10px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	),
+	right: (
+		minimize: (margin: 0 0 0 10px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		close: (margin: 0 8px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	)
+);
+$gtk3-window-buttons: if($relic-mac-buttons and $relic-mac-button-size == 14px, $_gtk3-window-buttons-mac, null);
 // below 16px the circle sits this much further into a 16px box (Chromium GTK4, Electron's glyph)
 $_relic-mac-shrink: (16px - $_relic-titlebutton-size) / 2;
 $relic-mac-dot-size: 6px;

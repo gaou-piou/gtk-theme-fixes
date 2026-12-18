@@ -726,7 +726,7 @@ $_app-boost: 8;
 	/* app-override:#{$app} end */
 }
 
-@if variable-exists("gtk3-window-buttons") {
+@if variable-exists("gtk3-window-buttons") and $gtk3-window-buttons != null {
 	@each $app, $v in $_app-overrides {
 		@include _app-window-buttons($app, map-get($v, bar-height), map-get($v, bar-padding), map-get($v, spacing));
 	}
