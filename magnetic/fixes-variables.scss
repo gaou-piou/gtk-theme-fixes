@@ -78,13 +78,13 @@ $collapse-tab-gap: 6px;
 // generic/fixes-3.0.scss.
 $gtk3-window-buttons: (
 	left: (
-		close: (margin: 0 3px 0 9px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		close: (margin: 0 3px 0 10px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
 		minimize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
-		maximize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
+		maximize: (margin: 0 7px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
 	),
 	right: (
-		minimize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		minimize: (margin: 0 3px 0 7px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
 		maximize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
-		close: (margin: 0 6px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
+		close: (margin: 0 7px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
 	)
 );

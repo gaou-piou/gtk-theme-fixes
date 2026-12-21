@@ -154,6 +154,18 @@ $chromium-gtk3-button-margin: null;
 // generic/fixes-3.0.scss.
 $_gtk3-window-buttons-normal: (
 	left: (
+		close: (margin: 0 4px 0 5px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		minimize: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		maximize: (margin: 0 5px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
+	),
+	right: (
+		minimize: (margin: 0 4px 0 5px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		maximize: (margin: 0 4px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
+		close: (margin: 0 5px 0 4px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
+	)
+);
+$_gtk3-window-buttons-mac: (
+	left: (
 		close: (margin: 0 0 0 9px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
 		minimize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
 		maximize: (margin: 0 9px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
@@ -162,18 +174,6 @@ $_gtk3-window-buttons-normal: (
 		minimize: (margin: 0 0 0 9px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
 		maximize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
 		close: (margin: 0 9px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
-	)
-);
-$_gtk3-window-buttons-mac: (
-	left: (
-		close: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
-		minimize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
-		maximize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px)
-	),
-	right: (
-		minimize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
-		maximize: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px),
-		close: (margin: 0 2px 0 2px, padding: 6px 6px 6px 6px, min: 0 0, height: 30px)
 	)
 );
 $gtk3-window-buttons: if($lavanda-mac-buttons, $_gtk3-window-buttons-mac, $_gtk3-window-buttons-normal);

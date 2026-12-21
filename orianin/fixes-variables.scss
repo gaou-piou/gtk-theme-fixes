@@ -94,13 +94,13 @@ $chromium-menu-item-radius: 5px;
 // generic/fixes-3.0.scss.
 $gtk3-window-buttons: (
 	left: (
-		close: (margin: 6px 1px 6px 1px, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px),
+		close: (margin: 6px 1px 6px 3px, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px),
 		minimize: (margin: 6px 0 6px 0, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px),
-		maximize: (margin: 6px 0 6px 0, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px)
+		maximize: (margin: 6px 4px 6px 0, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px)
 	),
 	right: (
-		minimize: (margin: 6px 0 6px 0, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px),
+		minimize: (margin: 6px 0 6px 4px, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px),
 		maximize: (margin: 6px 0 6px 0, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px),
-		close: (margin: 6px 1px 6px 1px, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px)
+		close: (margin: 6px 3px 6px 1px, padding: 6px 6px 6px 6px, min: 16px 0, height: 28px)
 	)
 );
