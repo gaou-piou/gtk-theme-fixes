@@ -316,6 +316,24 @@ headerbar viewswitcher.wide {
 	}
 }
 
+// With the start of the path scrolled away, Nautilus shades that side and draws a 1px line there
+// with its own 9px corners, whatever the theme gave the bar: a box sticking out of Orchis' pill
+// (2026-12-24). The shade and the viewport, which clips the path (the hover of a half-hidden button
+// had a straight edge there), take the bar's corners on that side, through the scrolled window; the
+// other side ends inside the bar and stays straight.
+.nautilus-pathbar > scrolledwindow:dir(ltr) {
+	&, > undershoot.left, > viewport {
+		border-top-left-radius: inherit;
+		border-bottom-left-radius: inherit;
+	}
+}
+.nautilus-pathbar > scrolledwindow:dir(rtl) {
+	&, > undershoot.right, > viewport {
+		border-top-right-radius: inherit;
+		border-bottom-right-radius: inherit;
+	}
+}
+
 // The location page's close button (address edit) is no longer joined to the entry, but themes that
 // round only the outer corners of a `.linked` group left it flat on the left (Lavanda, Colloid,
 // 2026-10-31). Opt in with $nautilus-location-button-radius (the radius of the other header buttons).
