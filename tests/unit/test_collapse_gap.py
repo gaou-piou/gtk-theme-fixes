@@ -84,10 +84,40 @@ def test_the_bottom_bar_keeps_its_padding(css):
     assert declared(css, 'toolbarview > .bottom-bar .collapse-spacing', 'padding-bottom') == '3px'
 
 
+PTYXIS = ('.ptyxis-window fullscreenbox > toolbarview > revealer.top-bar > windowhandle > '
+          'box.collapse-spacing')
+
+
 def test_ptyxis_has_no_padding_either(css):
-    ptyxis = 'fullscreenbox > toolbarview > revealer.top-bar > windowhandle > box.collapse-spacing'
-    assert px(declared(css, ptyxis, 'padding-bottom')) == 0
-    assert px(declared(css, f'{ptyxis} tabbar:last-child', 'margin-bottom')) == 0
+    assert declared(css, PTYXIS, 'padding-top') == '0'
+    assert declared(css, PTYXIS, 'padding-bottom') == '0'
+    assert declared(css, f'{PTYXIS} tabbar:last-child', 'margin-bottom') == '0'
+
+
+def specificity(selector):
+    """(classes and pseudo-classes, element names) of a selector without ids or :not()"""
+    return (len(re.findall(r'[.:][\w-]+', selector)),
+            len(re.findall(r'(?:^|[\s>])[a-z][\w-]*', selector)))
+
+
+def test_ptyxis_with_tabs_keeps_the_headerbar_padding(css):
+    # its .visual-bell-area sits inside the bars box, so both rules match that headerbar: the 3px of
+    # the has-tab-bar rule have to win over the exception's 0
+    tabs = [' '.join(one.split()) for sel, _ in re.findall(r'([^{}]+)\{([^{}]*)\}', css)
+            for one in sel.split(',') if 'has-tab-bar .' in one and one.strip().endswith('headerbar')]
+    assert tabs
+    for sel in tabs:
+        assert specificity(sel) > specificity(f'{PTYXIS} headerbar'), sel
+        assert declared(css, sel, 'padding-top') == '3px'
+
+
+def test_only_ptyxis_loses_the_top_padding(css):
+    # Text Editor and GNOME Web have a `fullscreenbox` of their own, without Ptyxis' .visual-bell-area:
+    # the unscoped rule left their header bar's buttons 3px from the window top (2026-12-27)
+    for sel, body in re.findall(r'([^{}]+)\{([^{}]*)\}', css):
+        for one in sel.split(','):
+            if 'fullscreenbox' in one:
+                assert '.ptyxis-window fullscreenbox' in ' '.join(one.split()), f'{one.strip()} {{{body}}}'
 
 
 def test_the_gap_does_not_depend_on_a_theme_variable():

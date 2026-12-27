@@ -765,7 +765,9 @@ toolbarview > .top-bar .collapse-spacing {
 // Ptyxis moves that padding inside its .visual-bell-area (app CSS, same selector minus the
 // class); the rule above outranks it at USER priority and would add the 3px twice. Its bar has
 // no gap to move into a headerbar either: nothing for the two rules above to do there.
-fullscreenbox > toolbarview > revealer.top-bar > windowhandle > box.collapse-spacing {
+// Ptyxis only: Text Editor and GNOME Web have a `fullscreenbox` too, without that area, and lost
+// the padding above their header bar (buttons 3px from the window top, 2026-12-27).
+.ptyxis-window fullscreenbox > toolbarview > revealer.top-bar > windowhandle > box.collapse-spacing {
 	padding-top: 0;
 	padding-bottom: 0;
 
@@ -789,8 +791,9 @@ fullscreenbox > toolbarview > revealer.top-bar > windowhandle > box.collapse-spa
 // headerbar colour (#2e2e32 dark) around the theme's headerbar: two bands, a gap between title bar
 // and tabs (Orchis, user report 2026-10-29). Give the 3px to the headerbar, as above: same height,
 // the theme's colour throughout, in :backdrop too. The visual bell still flashes the whole area:
-// Ptyxis clears the headerbar's background while it animates.
-window.ptyxis-window.has-tab-bar .visual-bell-area {
+// Ptyxis clears the headerbar's background while it animates. `.top-bar`: its headerbar is also
+// the one of the rule above, whose 0 it has to outrank.
+window.ptyxis-window.has-tab-bar .top-bar .visual-bell-area {
 	padding-top: 0;
 	padding-bottom: 0;
 
