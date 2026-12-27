@@ -47,6 +47,12 @@ EXEMPT = {
     # the 1px lines at y=6-7 across x 315-779 are the outline of MacTahoe's pill-shaped view switcher
     # (an extension's settings), not the headerbar's hairline (checked on the screenshot, 2026-11-10)
     ('MacTahoe-Dark-solid-alt', 'extension-prefs', 'seam'): "MacTahoe's view switcher pill outline (2026-11-10)",
+    # GNOME Web's address entry is wide enough to count as a line, and its outline starts 6px down
+    **{(theme, 'epiphany', 'seam'): "GNOME Web's address entry outline (2026-12-27)"
+       for theme in ('Jasper-Dark-Dracula', 'Jasper-Mac-Dark-Dracula', 'MacTahoe-Dark-solid-alt')},
+    # Lavanda's faint 24px circle ends 1px under the top of the short --app top area: the detector
+    # takes it for the window's border and measures the 8px glyph
+    ('Lavanda-Dark', 'chrome-app', 'size'): 'faint circle against the window top edge (2026-12-27)',
     # the browsers follow Chromium's 40px tab strip (Chromium, Chrome, Brave); Helium's 34px one puts
     # its buttons higher with the same CSS (user decision 2026-10-23)
     ('*', 'helium', 'close-gap'): "Helium's 34px tab strip: buttons higher than Chromium's (2026-10-23)",
