@@ -74,9 +74,10 @@ $chromium-menu-item-radius: 6px;
 $collapse-tab-gap: 6px;
 
 // GTK3 window buttons as a real GtkHeaderBar lays them out, measured once per button style with the
-// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Magnetic-Dark, 2026-12-18). Read by the app-override block at the end of
+// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Magnetic-Dark, 2026-12-18; the
+// mac build, 2026-12-28). Read by the app-override block at the end of
 // generic/fixes-3.0.scss.
-$gtk3-window-buttons: (
+$_gtk3-window-buttons-normal: (
 	left: (
 		close: (margin: 0 3px 0 10px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
 		minimize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px),
@@ -88,3 +89,82 @@ $gtk3-window-buttons: (
 		close: (margin: 0 7px 0 3px, padding: 0 0 0 0, min: 22px 22px, height: 22px)
 	)
 );
+
+// Window button style (PKGBUILD mac_buttons=true, which adds $mac_buttons: 'true' to upstream's
+// _tweaks.scss; else Magnetic's 22px glyph buttons above). Upstream's $window_button: 'mac' only
+// spaces them: no circles, so the buttons are painted by local-fixes-3.0 / 4.0, as Lavanda's: 14px red / yellow / green circles, 6px
+// apart, a dot on the close button on hover, grey in a backdrop window. Each value set !global below
+// replaces the glyph geometry above.
+$magnetic-mac-buttons: if(variable-exists("mac_buttons"), $mac_buttons == 'true', false);
+$magnetic-mac-button-size: 14px;
+// the colours of Jasper's and Colloid's mac circles (upstream _color-palette-default)
+$magnetic-mac-close: #fd5f51;
+$magnetic-mac-max: #38c76a;
+$magnetic-mac-min: #fdbe04;
+// the dot: an EVEN diameter (the circle's centre sits on a pixel boundary), a 1px antialiased edge
+$magnetic-mac-dot-size: 6px;
+$magnetic-mac-dot-shade: 50%;
+// how long the dot takes to appear (GTK4; none in GTK3): a feel, not a visible fade
+$magnetic-mac-dot-transition: 40ms;
+// minimize and maximize show the icon (no dot: that is the close button's) on hover and press, dark over
+// the yellow / green circle
+$magnetic-mac-glyph: rgba(black, 0.6);
+@function magnetic-mac-dot($c) {
+	$r: $magnetic-mac-dot-size / 2;
+	$d: mix(black, $c, $magnetic-mac-dot-shade);
+	@return radial-gradient(circle, $d ($r - 0.5px), transparentize($d, 1) ($r + 0.5px));
+}
+// the window controls space their buttons $space-size apart (upstream: border-spacing in GTK4, box
+// spacing in GTK3), the button margins add to it
+$magnetic-mac-button-gap: 6px;
+$magnetic-mac-button-margin: ($magnetic-mac-button-gap - $space-size) / 2;
+// Sass wants a variable declared at the top level before !global sets it. The generic fixes treat
+// these nulls as unset; the default decoration's button size has a fallback, spelled out here
+$titlebutton-default-decoration-size: $titlebutton-size;
+$titlebutton-default-decoration-inset: $titlebutton-inset;
+$windowcontrols-inner-margin: $windowcontrols-hmargin;
+$windowcontrols-margin: null;
+$nautilus-content-windowcontrols-margin: null;
+$chromium-gtk4-button-padding: null;
+$chromium-gtk3-button-margin: null;
+@if $magnetic-mac-buttons {
+	$windowcontrols-inner-margin: $magnetic-mac-button-margin !global;
+	$windowcontrols-hmargin: $magnetic-mac-button-margin !global;
+	$titlebutton-size: $magnetic-mac-button-size !global;
+	$gtk3-titlebutton-size: $magnetic-mac-button-size !global;
+	$titlebutton-default-decoration-size: $magnetic-mac-button-size !global;
+	$default-decoration-titlebutton-size: $magnetic-mac-button-size !global;
+	$titlebutton-box-height: $magnetic-mac-button-size !global;
+	// the box is the visible circle: no glyph inset
+	$titlebutton-inset: 0 !global;
+	$gtk3-titlebutton-inset: 0 !global;
+	$titlebutton-default-decoration-inset: 0 !global;
+	$default-decoration-button-offset: 1px !global;
+	$chromium-close-margin: 7px !global;
+	// upstream gives its 22px buttons ($large-size - 22px) / 2: the row is $large-size tall
+	// (with $medium-size the circle stretched to 14x26 in Nautilus)
+	$windowcontrols-margin: ($large-size - $magnetic-mac-button-size) / 2 !global;
+	$nautilus-content-windowcontrols-margin: $windowcontrols-margin !global;
+	$_mac-shrink: (16px - $magnetic-mac-button-size) / 2;
+	$chromium-gtk4-side: 12px !global;
+	$chromium-gtk4-button-margin: $magnetic-mac-button-margin - $_mac-shrink !global;
+	$chromium-gtk4-button-padding: 0 !global;
+	$chromium-gtk3-button-margin: $magnetic-mac-button-margin !global;
+	$chromium-gtk3-side: 12px + $_mac-shrink !global;
+	$electron-gtk3-side: 14px + $_mac-shrink !global;
+}
+
+// the mac buttons' GTK3 layout (see above)
+$_gtk3-window-buttons-mac: (
+	left: (
+		close: (margin: 0 0 0 14px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		minimize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 11px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	),
+	right: (
+		minimize: (margin: 0 0 0 11px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		close: (margin: 0 11px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	)
+);
+$gtk3-window-buttons: if($magnetic-mac-buttons, $_gtk3-window-buttons-mac, $_gtk3-window-buttons-normal);

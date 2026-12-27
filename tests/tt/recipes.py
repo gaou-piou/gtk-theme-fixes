@@ -97,7 +97,11 @@ RECIPES = {r.package: r for r in [
         # prepare() drops install.sh's gnome-theme-switcher install; DESTDIR in case it comes back
         env={'DESTDIR': '{tmp}'}, fixes=('mactahoe',)),
     _vince('magnetic-gtk-theme-fixed-git', 'magnetic-gtk-theme', {
-        'Magnetic-Dark': ['-t', 'default', '-c', 'dark', '-s', 'standard', '--tweaks', 'float', '-d', '{dest}']}, fixes=('magnetic',)),
+        'Magnetic-Dark': ['-t', 'default', '-c', 'dark', '-s', 'standard', '--tweaks', 'float', '-d', '{dest}'],
+        # the PKGBUILD's mac_buttons=true build: package() appends $mac_buttons to _tweaks.scss
+        'Magnetic-Mac-Dark': ['-t', 'default', '-c', 'dark', '-s', 'standard', '--tweaks', 'float', '-d', '{dest}']},
+        fixes=('magnetic',), built_as={'Magnetic-Mac-Dark': 'Magnetic-Dark'},
+        append={'Magnetic-Mac-Dark': {'src/sass/_tweaks.scss': "$mac_buttons: 'true';"}}),
     _vince('orchis-theme-fixed-git', 'orchis-theme', {
         'Orchis-Dark-Dracula': ['-t', 'default', '-c', 'dark', '--tweaks', 'dracula', '--round', '12px',
                                 '-d', '{dest}'],
