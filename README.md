@@ -62,7 +62,9 @@ The theme names stay the same. Colloid and Orchis take the same `mac_buttons` va
 (colloid/ and orchis/fixes-variables.scss); `themetest --theme Jasper-Mac-Dark-Dracula --all` (or
 `Orchis-Mac-Dark-Dracula`) checks the mac build. Lavanda has no such tweak upstream: its package
 adds `$mac_buttons: 'true'` to the theme's `_options.scss`, and lavanda/local-fixes-3.0 / 4.0 paint
-the circles themselves (same size, gap, colours and dot).
+the circles themselves (same size, gap, colours and dot). Graphite has no such tweak either: its
+package adds `$mac_buttons: 'true'` to `_tweaks.scss`, and graphite/local-fixes-3.0 / 4.0 paint the
+circles; `themetest --theme Graphite-Mac-Dark --all` checks them.
 
 ## Apps with their own header bar (TablePlus)
 

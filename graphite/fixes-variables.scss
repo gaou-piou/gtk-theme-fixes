@@ -106,9 +106,10 @@ $chromium-menu-item-radius: $corner-radius;
 $collapse-tab-gap: 6px;
 
 // GTK3 window buttons as a real GtkHeaderBar lays them out, measured once per button style with the
-// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Graphite-Dark, 2026-12-18). Read by the app-override block at the end of
+// theme loaded (tools/gtk3-titlebuttons-user.py THEME [--dark] --measure, Graphite-Dark, 2026-12-18; the
+// mac build, 2026-12-27). Read by the app-override block at the end of
 // generic/fixes-3.0.scss.
-$gtk3-window-buttons: (
+$_gtk3-window-buttons-normal: (
 	left: (
 		close: (margin: 0 3px 0 8px, padding: 0 0 0 0, min: 24px 24px, height: 24px),
 		minimize: (margin: 0 3px 0 3px, padding: 0 0 0 0, min: 24px 24px, height: 24px),
@@ -120,3 +121,79 @@ $gtk3-window-buttons: (
 		close: (margin: 0 5px 0 3px, padding: 0 0 0 0, min: 24px 24px, height: 24px)
 	)
 );
+
+// Window button style (PKGBUILD mac_buttons=true, which adds $mac_buttons: 'true' to upstream's
+// _tweaks.scss; else Graphite's flat glyphs above). Graphite has no mac style of its own, so the
+// buttons are painted by local-fixes-3.0 / 4.0, as Lavanda's: 14px red / yellow / green circles, 6px
+// apart, a dot on the close button on hover, grey in a backdrop window. Each value set !global below
+// replaces the glyph geometry above.
+$graphite-mac-buttons: if(variable-exists("mac_buttons"), $mac_buttons == 'true', false);
+$graphite-mac-button-size: 14px;
+// the colours of Jasper's and Colloid's mac circles (upstream _color-palette-default)
+$graphite-mac-close: #fd5f51;
+$graphite-mac-max: #38c76a;
+$graphite-mac-min: #fdbe04;
+// the dot: an EVEN diameter (the circle's centre sits on a pixel boundary), a 1px antialiased edge
+$graphite-mac-dot-size: 6px;
+$graphite-mac-dot-shade: 50%;
+// how long the dot takes to appear (GTK4; none in GTK3): a feel, not a visible fade
+$graphite-mac-dot-transition: 40ms;
+// minimize and maximize show the icon (no dot: that is the close button's) on hover and press, dark over
+// the yellow / green circle
+$graphite-mac-glyph: rgba(black, 0.6);
+@function graphite-mac-dot($c) {
+	$r: $graphite-mac-dot-size / 2;
+	$d: mix(black, $c, $graphite-mac-dot-shade);
+	@return radial-gradient(circle, $d ($r - 0.5px), transparentize($d, 1) ($r + 0.5px));
+}
+// the window controls space their buttons $space-size apart (upstream: border-spacing in GTK4, box
+// spacing in GTK3), the button margins add to it
+$graphite-mac-button-gap: 6px;
+$graphite-mac-button-margin: ($graphite-mac-button-gap - $space-size) / 2;
+// Sass wants a variable declared at the top level before !global sets it. The generic fixes treat
+// these nulls as unset; the default decoration's button size has a fallback, spelled out here
+$titlebutton-default-decoration-size: $titlebutton-size;
+$windowcontrols-margin: null;
+$nautilus-content-windowcontrols-margin: null;
+$chromium-gtk4-button-padding: null;
+$chromium-gtk3-button-margin: null;
+@if $graphite-mac-buttons {
+	$windowcontrols-inner-margin: $graphite-mac-button-margin !global;
+	$titlebutton-size: $graphite-mac-button-size !global;
+	$gtk3-titlebutton-size: $graphite-mac-button-size !global;
+	$titlebutton-default-decoration-size: $graphite-mac-button-size !global;
+	$default-decoration-titlebutton-size: $graphite-mac-button-size !global;
+	$titlebutton-box-height: $graphite-mac-button-size !global;
+	// the box is the visible circle: no glyph inset
+	$titlebutton-inset: 0 !global;
+	$gtk3-titlebutton-inset: 0 !global;
+	$titlebutton-default-decoration-inset: 0 !global;
+	$default-decoration-button-offset: 1px !global;
+	$chromium-close-margin: 7px !global;
+	// the circle level with the headerbar buttons ($medium-size), also in the path bar row of
+	// Nautilus' content pane: upstream pads windowcontrols by $space-size around the margins
+	$windowcontrols-margin: ($medium-size - $graphite-mac-button-size) / 2 - $space-size !global;
+	$nautilus-content-windowcontrols-margin: $windowcontrols-margin !global;
+	$_mac-shrink: (16px - $graphite-mac-button-size) / 2;
+	$chromium-gtk4-side: 12px !global;
+	$chromium-gtk4-button-margin: $graphite-mac-button-margin - $_mac-shrink !global;
+	$chromium-gtk4-button-padding: 0 !global;
+	$chromium-gtk3-button-margin: $graphite-mac-button-margin !global;
+	$chromium-gtk3-side: 12px + $_mac-shrink !global;
+	$electron-gtk3-side: 14px + $_mac-shrink !global;
+}
+
+// the mac buttons' GTK3 layout (see above)
+$_gtk3-window-buttons-mac: (
+	left: (
+		close: (margin: 0 0 0 13px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		minimize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 11px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	),
+	right: (
+		minimize: (margin: 0 0 0 11px, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		maximize: (margin: 0 0 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px),
+		close: (margin: 0 10px 0 0, padding: 0 0 0 0, min: 14px 14px, height: 14px)
+	)
+);
+$gtk3-window-buttons: if($graphite-mac-buttons, $_gtk3-window-buttons-mac, $_gtk3-window-buttons-normal);

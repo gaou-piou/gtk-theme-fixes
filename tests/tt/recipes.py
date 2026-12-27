@@ -70,8 +70,12 @@ RECIPES = {r.package: r for r in [
         'Graphite-Dark': ['-t', 'default', '-c', 'dark', '--tweaks', 'normal', 'rimless', 'float', 'colorful',
                           '--round', '14px', '-d', '{dest}'],
         'Graphite-purple-Dark': ['-t', 'purple', '-c', 'dark', '--tweaks', 'normal', 'rimless', 'float', 'colorful',
-                                 '--round', '14px', '-d', '{dest}']},
-        env={'DESTDIR': '{tmp}'}, fixes=('graphite',)),
+                                 '--round', '14px', '-d', '{dest}'],
+        # the PKGBUILD's mac_buttons=true build: package() appends $mac_buttons to _tweaks.scss
+        'Graphite-Mac-Dark': ['-t', 'default', '-c', 'dark', '--tweaks', 'normal', 'rimless', 'float', 'colorful',
+                              '--round', '14px', '-d', '{dest}']},
+        env={'DESTDIR': '{tmp}'}, fixes=('graphite',), built_as={'Graphite-Mac-Dark': 'Graphite-Dark'},
+        append={'Graphite-Mac-Dark': {'src/sass/_tweaks.scss': "$mac_buttons: 'true';"}}),
     _vince('jasper-gtk-theme-fixed-git', 'jasper-gtk-theme', {
         'Jasper-Dark-Dracula': ['-t', 'default', '-c', 'dark', '--tweaks', 'dracula', '-d', '{dest}'],
         # the PKGBUILD's mac_buttons=true build; install.sh names both builds alike (and ignores -n)
