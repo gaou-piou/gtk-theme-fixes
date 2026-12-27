@@ -300,3 +300,15 @@ def test_runner_session_failure_keeps_the_other_themes(monkeypatch, tmp_path):
     assert run.themes['Good'].apps['gedit'].views['active-left'].status == 'measured'
     bad = run.themes['Bad'].apps['gedit'].views['active-left']
     assert bad.status == 'unmeasured' and 'not ready' in bad.reason
+
+
+@pytest.mark.parametrize('active,source,included', [
+    ('Orchis-Light-Dracula', 'build', False),   # no recipe: build() raised KeyError and --all died
+    ('Orchis-Light-Dracula', 'installed', True),
+    ('Layan-Dark', 'build', True),              # not a representative, but a recipe builds it
+])
+def test_active_theme_joins_only_when_the_source_has_it(monkeypatch, active, source, included):
+    monkeypatch.setattr(selection, 'active_theme', lambda: active)
+    themes = selection.themes_for(source=source)
+    assert (active in themes) == included
+    assert set(selection.REPRESENTATIVES) <= set(themes)

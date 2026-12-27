@@ -16,7 +16,7 @@ from pathlib import Path
 from . import baseline
 from .apps import APPS, by_name
 from .probe import app_kinds_of_node, diff as probe_diff
-from .recipes import REPRESENTATIVES
+from .recipes import REPRESENTATIVES, family_of
 from .rules import CHROMIUM_KINDS, REFERENCE, RULES
 from .theme import ThemeRef
 
@@ -44,7 +44,7 @@ def active_theme():
         return None
 
 
-def themes_for(themes=None, families=None):
+def themes_for(themes=None, families=None, source='build'):
     if themes:
         return list(themes)
     if families:
@@ -57,7 +57,8 @@ def themes_for(themes=None, families=None):
         return out
     out = list(REPRESENTATIVES)
     a = active_theme()
-    if a and a not in out:
+    # building needs a recipe (family_of gives a theme none names back as itself)
+    if a and a not in out and (source != 'build' or family_of(a) != a):
         out.append(a)
     return out
 
@@ -151,7 +152,11 @@ def _select(themes=None, families=None, tags=None, apps=None, all_=False, source
     tags, apps = set(tags or ()), set(apps or ())
     rules = {t for t in tags if t in RULES} or set(RULES)
     jobs, warnings = [], []
-    for theme in themes_for(themes, families):
+    selected = themes_for(themes, families, source)
+    active = active_theme()
+    if not themes and not families and active and active not in selected:
+        warnings.append(f'active theme {active}: no recipe builds it, not checked (--source installed does)')
+    for theme in selected:
         ref = _theme_ref(theme, source)
         if all_:
             jobs.append(Job(theme, list(APPS), ['--all'], rules, ref))
