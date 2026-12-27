@@ -162,6 +162,14 @@ headerbar.titlebar, headerbar.default-decoration, headerbar {
 	}
 }
 
+// A GtkHeaderBar with has-subtitle (gedit, Marker) reserves the height of a title and a subtitle
+// even while it shows none. It measures the subtitle on a label outside the widget tree, which the
+// themes' `.titlebar .subtitle { font-size: smaller }` never reaches: Fluent's bar was 46px instead
+// of 44px, the window buttons 18px from the top and 17px from the side, 2026-12-27.
+label.subtitle {
+	font-size: smaller;
+}
+
 
 .titlebar, .titlebar:backdrop,
 .default-decoration, .default-decoration:backdrop,
