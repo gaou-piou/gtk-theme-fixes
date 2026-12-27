@@ -23,6 +23,9 @@ BROWSER_FLAGS = ('--user-data-dir={profile}', '--password-store=basic', '--no-fi
                  '--ozone-platform=wayland', 'about:blank')
 ELECTRON_FLAGS = ('--password-store=basic', '--gtk-version={gtk}', '--ozone-platform=wayland')
 GTK = {'GDK_BACKEND': 'wayland'}
+# no default-browser dialog over the window
+_EPIPHANY = ('sh', '-c', 'gsettings set org.gnome.Epiphany ask-for-default false; '
+             'exec epiphany --new-window about:blank')
 CHOOSER = Path(__file__).resolve().parent / '_chooser.py'
 TABGEOM = Path(__file__).resolve().parent / '_tabgeom.py'
 
@@ -239,7 +242,10 @@ APPS = [
     AppSpec('tabgeom', 'gtk4', ('python3', '-I', str(TABGEOM)), env=GTK, binary='python3'),
     AppSpec('nautilus-chooser', 'gtk4', ('python3', '-I', str(CHOOSER), '{work}'), env=GTK, primary=True,
             wm_class='org.gnome.Nautilus', binary='nautilus'),
-    AppSpec('text-editor', 'gtk4', ('gnome-text-editor', '--new-window', '--standalone'), env=GTK),
+    # GNOME Web: its header bar (address entry, icon buttons) sits in a `fullscreenbox`, like Ptyxis'
+    AppSpec('epiphany', 'gtk4', _EPIPHANY, env={**GTK, 'GTK_A11Y': 'none'}, wait=8),
+    # primary: its header bar sits in a `fullscreenbox` of its own, as GNOME Web's (2026-12-27)
+    AppSpec('text-editor', 'gtk4', ('gnome-text-editor', '--new-window', '--standalone'), env=GTK, primary=True),
     # libadwaita's AdwToolbarView: its top bar is meant to be flat (Adwaita: `toolbarview > .top-bar
     # headerbar { box-shadow: none }`), the app the user saw a line in (2026-10-26)
     AppSpec('gnome-extensions', 'gtk4', ('gnome-extensions-app',), env=GTK, wait=4),

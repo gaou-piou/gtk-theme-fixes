@@ -74,9 +74,10 @@ def test_auto_electron_nodes_select_both_electron_kinds(env):
 
 
 def test_auto_plain_gtk4_node_selects_gtk4(env):
-    # the file chooser is a gtk4 primary too: a GTK4 change is checked on both Nautilus windows
+    # the file chooser is a gtk4 primary too: a GTK4 change is checked on both Nautilus windows, and on
+    # Text Editor, whose header bar sits in a `fullscreenbox`
     env['probe'] = changed('gtk4-plain/start/close')
-    assert names(selection.select(['T'])[0]) == {'nautilus', 'nautilus-chooser'}
+    assert names(selection.select(['T'])[0]) == {'nautilus', 'nautilus-chooser', 'text-editor'}
 
 
 def test_auto_version_change(env):
