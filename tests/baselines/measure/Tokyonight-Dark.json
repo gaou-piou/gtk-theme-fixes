@@ -1,309 +1,309 @@
 {
  "apps": {
   "bitwarden": {
-   "_version": "bitwarden-bin 2026.10.0-1 Electron/43.5.0",
+   "_version": "bitwarden-bin 2026.11.2-1 Electron/45.4.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   },
   "bitwarden@gtk3": {
-   "_version": "bitwarden-bin 2026.10.0-1 Electron/43.5.0",
+   "_version": "bitwarden-bin 2026.11.2-1 Electron/45.4.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   },
   "brave": {
-   "_version": "brave-bin 1:1.97.59-1",
+   "_version": "brave-bin 1:1.101.68-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    }
   },
   "brave@gtk3": {
-   "_version": "brave-bin 1:1.97.59-1",
+   "_version": "brave-bin 1:1.101.68-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    }
   },
   "chrome": {
-   "_version": "google-chrome 156.0.8078.47-1",
+   "_version": "google-chrome 159.0.8154.112-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    }
   },
   "chrome@gtk3": {
-   "_version": "google-chrome 156.0.8078.47-1",
+   "_version": "google-chrome 159.0.8154.112-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 12,
+    "side": 13,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 12
+    "top": 13
    }
   },
   "chromium": {
@@ -409,246 +409,246 @@
    }
   },
   "extension-prefs": {
-   "_version": "gnome-shell 1:51.1-1.1",
+   "_version": "gnome-shell 1:51.2-1.1",
    "active-left": {
     "pitches": [],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "active-right": {
     "pitches": [],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-left": {
     "pitches": [],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-right": {
     "pitches": [],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    }
   },
   "freetube": {
-   "_version": "freetube-git 0.25.3.beta.r10801.efcd3ca-1 electron42 42.11.18-1",
+   "_version": "freetube-git 0.26.1.beta.r11367.8efdcc9-1 electron44-bin 44.13.3-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   },
   "freetube@gtk3": {
-   "_version": "freetube-git 0.25.3.beta.r10801.efcd3ca-1 electron42 42.11.18-1",
+   "_version": "freetube-git 0.26.1.beta.r11367.8efdcc9-1 electron44-bin 44.13.3-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   },
   "gedit": {
-   "_version": "gedit 51.0-1.1",
+   "_version": "gedit 51.1-1.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    }
   },
   "gnome-extensions": {
    "_version": "gnome-extensions-app 51alpha-1.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    }
   },
   "helium": {
@@ -757,302 +757,302 @@
    "_version": "lxappearance 0.6.4-3.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   },
   "nautilus": {
-   "_version": "nautilus 51.1-1.1",
+   "_version": "nautilus 51.2-1.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    }
   },
   "nautilus-chooser": {
-   "_version": "nautilus 51.1-1.1",
+   "_version": "nautilus 51.2-1.1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    }
   },
   "sourcegit": {
-   "_version": "sourcegit-bin 2026.22-1",
+   "_version": "sourcegit-bin 2026.25-1",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   },
   "tilix": {
    "_version": "tilix-git 1.9.6.r72.g46b6a7c-3",
    "active-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "active-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-left": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    },
    "backdrop-right": {
     "pitches": [
-     22,
-     22
+     20,
+     20
     ],
-    "side": 15,
+    "side": 16,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 15
+    "top": 16
    }
   },
   "vesktop": {
-   "_version": "vesktop 1.6.8-1 Electron/44.9.3",
+   "_version": "vesktop 1.7.2-1 Electron/45.5.0",
    "active-left": {
     "pitches": [
-     22
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "active-right": {
     "pitches": [
-     22
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-left": {
     "pitches": [
-     22
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    },
    "backdrop-right": {
     "pitches": [
-     22
+     20
     ],
-    "side": 14,
+    "side": 15,
     "size": [
-     16,
-     16
+     14,
+     14
     ],
-    "top": 14
+    "top": 15
    }
   }
  },
@@ -1068,11 +1068,11 @@
    "text_scaling": 1.0
   },
   "versions": {
-   "gnome-shell": "GNOME Shell 51.1",
+   "gnome-shell": "GNOME Shell 51.2",
    "gtk3": "gtk3 1:3.24.52-2.1",
-   "gtk4": "gtk4 1:4.24.1-1.1",
+   "gtk4": "gtk4 1:4.24.2-1.1",
    "libadwaita": "libadwaita 1:1.10.0-1.1",
-   "mutter": "mutter 51.1-1"
+   "mutter": "mutter 51.2-2"
   }
  }
 }

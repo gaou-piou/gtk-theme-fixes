@@ -4397,7 +4397,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:9608:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 9px; /* gtk.css:9607:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:9640:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 9px; /* gtk.css:9639:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/end/close/image": {
    "border": [
@@ -4422,7 +4422,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/end/close/image:backdrop": {
    "border": [
@@ -4447,7 +4447,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/end/close:backdrop": {
    "border": [
@@ -4482,7 +4482,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:9608:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 9px; /* gtk.css:9607:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:9640:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 9px; /* gtk.css:9639:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/end/maximize": {
    "border": [
@@ -4517,7 +4517,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/end/maximize/image": {
    "border": [
@@ -4542,7 +4542,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/end/maximize/image:backdrop": {
    "border": [
@@ -4567,7 +4567,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/end/maximize:backdrop": {
    "border": [
@@ -4602,7 +4602,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/end/minimize": {
    "border": [
@@ -4625,10 +4625,10 @@
     17,
     0,
     17,
-    0
+    11
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -4637,7 +4637,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 11px; /* gtk.css:9630:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/end/minimize/image": {
    "border": [
@@ -4662,7 +4662,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/end/minimize/image:backdrop": {
    "border": [
@@ -4687,7 +4687,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/end/minimize:backdrop": {
    "border": [
@@ -4710,10 +4710,10 @@
     17,
     0,
     17,
-    0
+    11
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -4722,7 +4722,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 11px; /* gtk.css:9630:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/end/windowcontrols": {
    "border": [
@@ -4738,7 +4738,7 @@
     0
    ],
    "min": [
-    63,
+    74,
     48
    ],
    "padding": [
@@ -4763,7 +4763,7 @@
     0
    ],
    "min": [
-    63,
+    74,
     48
    ],
    "padding": [
@@ -4807,7 +4807,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 13px; /* gtk.css:9602:3-21 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:9603:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 13px; /* gtk.css:9634:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:9635:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/start/close/image": {
    "border": [
@@ -4832,7 +4832,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/start/close/image:backdrop": {
    "border": [
@@ -4857,7 +4857,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/start/close:backdrop": {
    "border": [
@@ -4892,7 +4892,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 13px; /* gtk.css:9602:3-21 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:9603:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 13px; /* gtk.css:9634:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:9635:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/start/maximize": {
    "border": [
@@ -4913,12 +4913,12 @@
    ],
    "margin": [
     17,
-    0,
+    11,
     17,
     0
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -4927,7 +4927,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 11px; /* gtk.css:9626:3-22 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/start/maximize/image": {
    "border": [
@@ -4952,7 +4952,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/start/maximize/image:backdrop": {
    "border": [
@@ -4977,7 +4977,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/start/maximize:backdrop": {
    "border": [
@@ -4998,12 +4998,12 @@
    ],
    "margin": [
     17,
-    0,
+    11,
     17,
     0
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -5012,7 +5012,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 11px; /* gtk.css:9626:3-22 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/start/minimize": {
    "border": [
@@ -5047,7 +5047,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/start/minimize/image": {
    "border": [
@@ -5072,7 +5072,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/start/minimize/image:backdrop": {
    "border": [
@@ -5097,7 +5097,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4-plain/start/minimize:backdrop": {
    "border": [
@@ -5132,7 +5132,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4-plain/start/windowcontrols": {
    "border": [
@@ -5148,7 +5148,7 @@
     0
    ],
    "min": [
-    67,
+    78,
     48
    ],
    "padding": [
@@ -5173,7 +5173,7 @@
     0
    ],
    "min": [
-    67,
+    78,
     48
    ],
    "padding": [
@@ -5217,7 +5217,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:9608:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 9px; /* gtk.css:9607:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:9640:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 9px; /* gtk.css:9639:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/end/close/image": {
    "border": [
@@ -5242,7 +5242,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/end/close/image:backdrop": {
    "border": [
@@ -5267,7 +5267,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/end/close:backdrop": {
    "border": [
@@ -5302,7 +5302,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:9608:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 9px; /* gtk.css:9607:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:9640:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 9px; /* gtk.css:9639:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/end/maximize": {
    "border": [
@@ -5337,7 +5337,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/end/maximize/image": {
    "border": [
@@ -5362,7 +5362,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/end/maximize/image:backdrop": {
    "border": [
@@ -5387,7 +5387,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/end/maximize:backdrop": {
    "border": [
@@ -5422,7 +5422,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/end/minimize": {
    "border": [
@@ -5445,10 +5445,10 @@
     17,
     0,
     17,
-    0
+    11
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -5457,7 +5457,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 11px; /* gtk.css:9630:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/end/minimize/image": {
    "border": [
@@ -5482,7 +5482,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/end/minimize/image:backdrop": {
    "border": [
@@ -5507,7 +5507,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/end/minimize:backdrop": {
    "border": [
@@ -5530,10 +5530,10 @@
     17,
     0,
     17,
-    0
+    11
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -5542,7 +5542,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 11px; /* gtk.css:9630:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/end/windowcontrols": {
    "border": [
@@ -5558,7 +5558,7 @@
     0
    ],
    "min": [
-    63,
+    74,
     48
    ],
    "padding": [
@@ -5583,7 +5583,7 @@
     0
    ],
    "min": [
-    63,
+    74,
     48
    ],
    "padding": [
@@ -5627,7 +5627,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 13px; /* gtk.css:9602:3-21 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:9603:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 13px; /* gtk.css:9634:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:9635:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/start/close/image": {
    "border": [
@@ -5652,7 +5652,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/start/close/image:backdrop": {
    "border": [
@@ -5677,7 +5677,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/start/close:backdrop": {
    "border": [
@@ -5712,7 +5712,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 13px; /* gtk.css:9602:3-21 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:9603:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 13px; /* gtk.css:9634:3-21 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:9635:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/start/maximize": {
    "border": [
@@ -5733,12 +5733,12 @@
    ],
    "margin": [
     17,
-    0,
+    11,
     17,
     0
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -5747,7 +5747,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 11px; /* gtk.css:9626:3-22 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/start/maximize/image": {
    "border": [
@@ -5772,7 +5772,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/start/maximize/image:backdrop": {
    "border": [
@@ -5797,7 +5797,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/start/maximize:backdrop": {
    "border": [
@@ -5818,12 +5818,12 @@
    ],
    "margin": [
     17,
-    0,
+    11,
     17,
     0
    ],
    "min": [
-    14,
+    25,
     48
    ],
    "padding": [
@@ -5832,7 +5832,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 11px; /* gtk.css:9626:3-22 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/start/minimize": {
    "border": [
@@ -5867,7 +5867,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/start/minimize/image": {
    "border": [
@@ -5892,7 +5892,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/start/minimize/image:backdrop": {
    "border": [
@@ -5917,7 +5917,7 @@
     0,
     0
    ],
-   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9926:3-19 */\nmin-height: 14px; /* gtk.css:9927:3-20 */"
+   "style": "padding-top: 0; /* gtk.css:5260:3-14 */\npadding-left: 0; /* gtk.css:5260:3-14 */\npadding-bottom: 0; /* gtk.css:5260:3-14 */\npadding-right: 0; /* gtk.css:5260:3-14 */\nborder-top-left-radius: 100%; /* gtk.css:1228:104-124 */\nborder-top-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-right-radius: 100%; /* gtk.css:1228:104-124 */\nborder-bottom-left-radius: 100%; /* gtk.css:1228:104-124 */\nmin-width: 14px; /* gtk.css:9995:3-19 */\nmin-height: 14px; /* gtk.css:9996:3-20 */"
   },
   "gtk4/start/minimize:backdrop": {
    "border": [
@@ -5952,7 +5952,7 @@
     0,
     0
    ],
-   "style": "margin-top: 17px; /* gtk.css:9921:3-20 */\nmargin-left: 0; /* gtk.css:10059:3-20 */\nmargin-bottom: 17px; /* gtk.css:9922:3-23 */\nmargin-right: 0; /* gtk.css:10060:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9919:3-19 */\nmin-height: 14px; /* gtk.css:9920:3-20 */"
+   "style": "margin-top: 17px; /* gtk.css:9990:3-20 */\nmargin-left: 0; /* gtk.css:10148:3-20 */\nmargin-bottom: 17px; /* gtk.css:9991:3-23 */\nmargin-right: 0; /* gtk.css:10149:3-21 */\npadding-top: 0; /* gtk.css:5252:3-14 */\npadding-left: 0; /* gtk.css:5252:3-14 */\npadding-bottom: 0; /* gtk.css:5252:3-14 */\npadding-right: 0; /* gtk.css:5252:3-14 */\nborder-top-style: none; /* gtk.css:1641:3-16 */\nborder-top-width: 0; /* gtk.css:1641:3-16 */\nborder-left-style: none; /* gtk.css:1641:3-16 */\nborder-left-width: 0; /* gtk.css:1641:3-16 */\nborder-bottom-style: none; /* gtk.css:1641:3-16 */\nborder-bottom-width: 0; /* gtk.css:1641:3-16 */\nborder-right-style: none; /* gtk.css:1641:3-16 */\nborder-right-width: 0; /* gtk.css:1641:3-16 */\nborder-top-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-right-radius: 9999px; /* gtk.css:974:3-25 */\nborder-bottom-left-radius: 9999px; /* gtk.css:974:3-25 */\nborder-top-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-right-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-bottom-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-left-color: rgba(0,0,0,0); /* gtk.css:1641:3-16 */\nborder-image-source: none; /* gtk.css:1641:3-16 */\nborder-image-repeat: stretch; /* gtk.css:1641:3-16 */\nborder-image-slice: 100%; /* gtk.css:1641:3-16 */\nborder-image-width: 1; /* gtk.css:1641:3-16 */\nmin-width: 14px; /* gtk.css:9988:3-19 */\nmin-height: 14px; /* gtk.css:9989:3-20 */"
   },
   "gtk4/start/windowcontrols": {
    "border": [
@@ -5968,7 +5968,7 @@
     0
    ],
    "min": [
-    67,
+    78,
     48
    ],
    "padding": [
@@ -5993,7 +5993,7 @@
     0
    ],
    "min": [
-    67,
+    78,
     48
    ],
    "padding": [
