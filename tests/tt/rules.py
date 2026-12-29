@@ -50,6 +50,9 @@ EXEMPT = {
     # GNOME Web's address entry is wide enough to count as a line, and its outline starts 6px down
     **{(theme, 'epiphany', 'seam'): "GNOME Web's address entry outline (2026-12-27)"
        for theme in ('Jasper-Dark-Dracula', 'Jasper-Mac-Dark-Dracula', 'MacTahoe-Dark-solid-alt')},
+    # Black Box's folder tab outline: with the 14px mac circles the tab is wide enough to count as a line
+    # (the normal build draws the same outline at the same height, checked on the screenshots)
+    ('Fluent-round-Mac-Dark', 'blackbox-tabs', 'seam'): "Black Box's tab outline (2026-12-29)",
     # Lavanda's faint 24px circle ends 1px under the top of the short --app top area: the detector
     # takes it for the window's border and measures the 8px glyph
     ('Lavanda-Dark', 'chrome-app', 'size'): 'faint circle against the window top edge (2026-12-27)',

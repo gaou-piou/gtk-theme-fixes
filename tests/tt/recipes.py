@@ -65,7 +65,12 @@ RECIPES = {r.package: r for r in [
         'Colloid-Dark': ['-t', 'default', '-c', 'dark', '--tweaks', 'float', 'rimless', '-d', '{dest}']}, fixes=('colloid',)),
     _vince('fluent-gtk-theme-fixed-git', 'fluent-gtk-theme', {
         'Fluent-round-Dark': ['-t', 'default', '-c', 'dark', '-i', 'default', '-s', 'standard',
-                              '--tweaks', 'solid', 'round', 'float', 'noborder', '-d', '{dest}']}, fixes=('fluent',)),
+                              '--tweaks', 'solid', 'round', 'float', 'noborder', '-d', '{dest}'],
+        # the PKGBUILD's mac_buttons=true build: package() appends $mac_buttons to _tweaks.scss
+        'Fluent-round-Mac-Dark': ['-t', 'default', '-c', 'dark', '-i', 'default', '-s', 'standard',
+                                  '--tweaks', 'solid', 'round', 'float', 'noborder', '-d', '{dest}']},
+        fixes=('fluent',), built_as={'Fluent-round-Mac-Dark': 'Fluent-round-Dark'},
+        append={'Fluent-round-Mac-Dark': {'src/_sass/_tweaks.scss': "$mac_buttons: 'true';"}}),
     _vince('graphite-gtk-theme-fixed-git', 'graphite-gtk-theme', {
         'Graphite-Dark': ['-t', 'default', '-c', 'dark', '--tweaks', 'normal', 'rimless', 'float', 'colorful',
                           '--round', '14px', '-d', '{dest}'],
